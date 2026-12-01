@@ -1,0 +1,74 @@
+
+# Day 36 — HTTP Security Headers & Secure Cookies 🔐
+
+## Overview
+
+Today, I started Week 6 of my cybersecurity learning journey by exploring HTTP security headers and secure cookie configurations.
+
+After learning about HTTP, HTTPS, headers, and cookies in Week 5, I am now focusing on how these components help protect web applications against common security threats.
+
+## What I Learned
+
+### 1. HTTP Security Headers
+
+HTTP security headers help browsers apply additional security restrictions when interacting with web applications.
+
+Some important security headers include:
+
+- Content-Security-Policy (CSP)
+- Strict-Transport-Security (HSTS)
+- X-Content-Type-Options
+- X-Frame-Options
+- Referrer-Policy
+
+### 2. Secure Cookies
+
+Cookies are used to maintain sessions and store information in web applications.
+
+I explored the following cookie security attributes:
+
+- Secure
+- HttpOnly
+- SameSite
+
+These attributes help protect cookies against certain types of attacks and unauthorized access.
+
+### 3. Why These Security Features Matter
+
+Properly configured security headers and cookies can help:
+
+- Reduce the risk of Cross-Site Scripting (XSS).
+- Protect session cookies.
+- Prevent certain types of clickjacking.
+- Enforce secure HTTPS connections.
+- Improve the overall security of web applications.
+
+## Hands-On Practice
+
+My practical activities for today:
+
+- Inspect HTTP response headers using browser developer tools.
+- Identify security-related headers.
+- Review cookie attributes in a test application.
+- Compare secure and insecure cookie configurations.
+- Document my observations.
+
+## Key Takeaway
+
+Today, I learned that web application security is not only about identifying vulnerabilities. It is also about understanding how proper configurations can reduce security risks.
+
+## Tools
+
+- Browser Developer Tools
+- Burp Suite Community Edition
+- OWASP Web Security Testing Guide
+
+## Ethical Practice
+
+All testing will be performed in authorized environments and educational labs.
+
+---
+
+**Progress:** Day 36 / Week 6
+
+#CyberSecurity #WebSecurity #HTTP #Cookies #LearningInPublic
