@@ -1,1 +1,135 @@
 
+
+# Day 68 – Regular Expressions (Regex) for Security
+
+## Introduction
+
+Regular Expressions, commonly called Regex, are patterns used to search, identify, and extract specific information from text.
+
+In cybersecurity, Regex is useful for processing logs, identifying patterns, validating input formats, and extracting relevant information from security records.
+
+Today, I explored Python's `re` module and its applications in defensive security.
+
+## Objectives
+
+- Understand regular expressions.
+- Learn common Regex symbols.
+- Use Python's `re` module.
+- Search for patterns in text.
+- Extract information from sample logs.
+- Understand Regex applications in security monitoring.
+
+## 1. What Is Regex?
+
+Regex allows developers to define patterns that match specific text.
+
+For example:
+
+- Find email addresses in a document.
+- Identify IP address-like strings.
+- Search for failed login messages.
+- Extract timestamps from logs.
+
+## 2. Common Regex Symbols
+
+| Symbol | Meaning |
+|---|---|
+| `.` | Matches any character except a newline by default. |
+| `\d` | Matches a digit. |
+| `\w` | Matches a word character. |
+| `\s` | Matches whitespace. |
+| `+` | Matches one or more occurrences. |
+| `*` | Matches zero or more occurrences. |
+| `^` | Matches the beginning of a string. |
+| `$` | Matches the end of a string. |
+| `[abc]` | Matches one character from the set. |
+
+## 3. Using Regex in Python
+
+Python provides the built-in `re` module.
+
+```python
+import re
+
+text = "Failed login attempt detected"
+
+if re.search(r"Failed login", text):
+    print("Authentication failure event found.")
+```
+
+## 4. Extracting IP Address-Like Patterns
+
+```python
+import re
+
+text = "Connection recorded from 192.168.1.10"
+
+pattern = r"\b(?:\d{1,3}\.){3}\d{1,3}\b"
+
+result = re.findall(pattern, text)
+
+print(result)
+```
+
+This pattern identifies IPv4-shaped strings. It does not verify whether the address is a valid IPv4 address.
+
+## 5. Extracting Email Addresses
+
+```python
+import re
+
+text = "Contact: analyst@example.com"
+
+pattern = r"[\w.-]+@[\w.-]+\.\w+"
+
+emails = re.findall(pattern, text)
+
+print(emails)
+```
+
+This is a basic pattern and does not cover every valid email format.
+
+## 6. Searching Security Logs
+
+```python
+import re
+
+log = """
+INFO Login successful
+WARNING Failed login attempt
+ERROR Service unavailable
+WARNING Failed login attempt
+"""
+
+matches = re.findall(r"WARNING.*", log)
+
+for match in matches:
+    print(match)
+```
+
+## 7. Applications in Cybersecurity
+
+Regex can help with:
+
+- Log filtering.
+- Data extraction.
+- Input validation.
+- Security event classification.
+- Identifying suspicious text patterns.
+- Processing large text files.
+
+## Key Learning Outcomes
+
+- Understood regular expression patterns.
+- Practiced Python's `re` module.
+- Extracted information from sample text.
+- Identified log event patterns.
+- Explored Regex in security automation.
+
+## Conclusion
+
+Regex is a useful tool for analyzing structured and unstructured text. Combined with Python, it can help automate data extraction, log filtering, and defensive security monitoring.
+
+**Day 68 completed — Regex for Security.**
+
+
