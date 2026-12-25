@@ -1,0 +1,142 @@
+# Day 41 —# Day 41 —# Day 41 — Introduction to SOC (Security Operations Center)
+
+## 📌 What is a SOC?
+
+SOC stands for **Security Operations Center**. It is a centralized team or department responsible for monitoring, detecting, analyzing, and responding to cybersecurity threats.
+
+A SOC helps organizations protect their systems, networks, applications, and sensitive information from security incidents.
+
+Its main purpose is to identify suspicious activities and respond to potential threats before they cause serious damage.
+
+## 🛡️ Main Responsibilities of a SOC
+
+A Security Operations Center performs several important tasks:
+
+1. **Continuous Monitoring:** Observing systems and networks for unusual activities.
+2. **Threat Detection:** Identifying potential cyber threats and suspicious behavior.
+3. **Log Analysis:** Reviewing system, application, and network logs.
+4. **Incident Response:** Investigating and responding to security incidents.
+5. **Threat Intelligence:** Collecting information about known and emerging threats.
+6. **Reporting:** Documenting security events, investigations, and findings.
+
+## 👨‍💻 SOC Team Roles
+
+Different professionals work together to maintain an organization's security.
+
+### 1. SOC Analyst — Tier 1
+- Monitors security alerts.
+- Performs initial alert investigation.
+- Identifies suspicious activities.
+- Escalates important incidents.
+
+### 2. SOC Analyst — Tier 2
+- Performs deeper investigations.
+- Analyzes security incidents.
+- Identifies possible attack methods.
+- Supports incident containment.
+
+### 3. SOC Analyst — Tier 3
+- Handles complex security investigations.
+- Performs advanced threat analysis.
+- Develops detection improvements.
+- Supports threat hunting.
+
+### 4. SOC Manager
+- Manages SOC operations.
+- Coordinates the security team.
+- Reviews performance and incident reports.
+
+## 🔍 Important SOC Tools
+
+SOC analysts use different tools to monitor and investigate security events.
+
+| Tool | Purpose |
+|---|---|
+| SIEM | Collects and analyzes security logs |
+| EDR | Monitors and helps protect endpoints |
+| IDS | Detects suspicious network activity |
+| IPS | Detects and helps prevent malicious traffic |
+| Firewall | Controls incoming and outgoing network traffic |
+| Threat Intelligence Platforms | Provide information about known threats |
+
+Examples of SIEM platforms include:
+
+- Splunk
+- IBM QRadar
+- Microsoft Sentinel
+- Elastic Security
+
+## 🔄 Basic SOC Workflow
+
+A typical SOC investigation follows these stages:
+
+1. **Monitor:** Collect security events from different systems.
+2. **Detect:** Identify suspicious activity through alerts.
+3. **Triage:** Determine the priority and potential impact of an alert.
+4. **Investigate:** Analyze logs and gather relevant evidence.
+5. **Respond:** Follow the organization's incident response procedures.
+6. **Document:** Record findings and actions taken.
+
+## 🚨 Examples of Security Alerts
+
+A SOC analyst may investigate alerts such as:
+
+- Multiple failed login attempts.
+- Login from an unusual location.
+- Unexpected network connections.
+- Suspicious file activity.
+Malware detection by endpoint security software.
+
+Unusual privilege escalation activity.
+
+An alert does not always mean an attack has occurred. Analysts investigate the available evidence before deciding whether an incident is genuine.
+
+🔐 Why SOC is Important in Cybersecurity
+
+A SOC helps organizations:
+
+Detect threats early.
+
+Reduce the impact of security incidents.
+
+Monitor network and endpoint activity.
+
+Investigate suspicious behavior.
+
+Improve their overall security posture.
+
+Maintain visibility across their IT infrastructure.
+
+🧠 What I Learned
+
+SOC stands for Security Operations Center.
+
+SOC teams monitor and protect organizational systems.
+
+SOC analysts investigate security alerts.
+
+SIEM tools help collect and analyze logs.
+
+SOC teams follow structured investigation and response processes.
+
+Not every security alert represents a confirmed threat.
+
+🎯 Key Takeaway
+
+A Security Operations Center plays an important role in modern cybersecurity. It combines people, processes, and security technologies to detect and respond to threats.
+
+Understanding SOC operations is an important step toward becoming a defensive cybersecurity professional.
+
+📚 Learning Resources
+
+IBM — What is a SOC?
+
+Microsoft Security
+
+TryHackMe
+
+🚀 Next Step
+
+Day 42 — Role and Responsibilities of a SOC Analyst
+
+#CyberSecurity #SOC #SOCAnalyst #BlueTeam #DefensiveSecurity #LearningJourney
