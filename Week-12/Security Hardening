@@ -1,1 +1,162 @@
+# Day 88 – Security Hardening
 
+## Introduction
+
+Security Hardening is the process of reducing vulnerabilities and improving the security of systems, applications, networks, and devices.
+
+It involves removing unnecessary services, applying security updates, configuring access controls, and following secure configuration standards.
+
+The main goal is to reduce the attack surface and protect systems against potential threats.
+
+## 1. What is Attack Surface?
+
+An attack surface refers to all the possible points through which an unauthorized person could attempt to access or compromise a system.
+
+Examples include:
+
+- Open network ports.
+- Running services.
+- User accounts.
+- Web applications.
+- Remote access services.
+- Outdated software.
+
+Reducing unnecessary exposure helps strengthen system security.
+
+## 2. Types of Security Hardening
+
+### Operating System Hardening
+Improving the security configuration of Windows and Linux systems.
+
+### Network Hardening
+Securing network devices, communication, and firewall configurations.
+
+### Application Hardening
+Removing insecure configurations and applying secure development practices.
+
+### Server Hardening
+Protecting servers through access controls, updates, and service management.
+
+### Database Hardening
+Protecting database access, permissions, and sensitive information.
+
+## 3. Linux Security Hardening
+
+Important practices include:
+
+- Remove unnecessary user accounts.
+- Apply appropriate file permissions.
+- Restrict administrative privileges.
+- Secure SSH configurations.
+- Configure firewall policies.
+- Disable unnecessary services.
+- Install security updates.
+- Monitor system logs.
+- Review scheduled tasks.
+- Maintain secure backups.
+
+## 4. Windows Security Hardening
+
+Important practices include:
+
+- Enable Windows security features.
+- Apply regular security updates.
+- Configure Windows Defender Firewall.
+- Use Microsoft Defender Antivirus.
+- Apply strong authentication policies.
+- Restrict administrator privileges.
+- Enable appropriate audit policies.
+- Monitor Windows Event Logs.
+- Secure remote access.
+- Maintain regular backups.
+
+## 5. Network Security Hardening
+
+- Use secure network protocols.
+- Restrict unnecessary open ports.
+- Apply firewall rules.
+- Segment networks.
+- Secure wireless networks.
+- Monitor network traffic.
+- Update network device firmware.
+- Restrict administrative interfaces.
+
+## 6. Application Security Hardening
+
+- Remove unnecessary application features.
+- Use secure authentication.
+- Validate untrusted input.
+- Configure security headers.
+- Keep frameworks updated.
+- Protect sensitive configuration files.
+- Apply least-privilege access.
+- Monitor application logs.
+
+## 7. Security Hardening Tools
+
+- Lynis.
+- OpenSCAP.
+- CIS-CAT.
+- Microsoft Security Compliance Toolkit.
+- Wazuh.
+- UFW.
+- Windows Defender Firewall.
+
+## 8. Security Hardening Standards
+
+### CIS Benchmarks
+Provide configuration recommendations for improving the security of operating systems, applications, and infrastructure.
+
+### NIST Security Guidelines
+Provide frameworks and recommendations for managing cybersecurity risks.
+
+### ISO/IEC 27001
+Provides requirements for establishing and maintaining an information security management system.
+
+## 9. Security Hardening Checklist
+
+| Security Area | Hardening Activity |
+|---|---|
+| User Accounts | Remove unnecessary accounts |
+| Passwords | Apply secure authentication policies |
+| Permissions | Follow least privilege |
+| SSH | Secure remote access |
+| Firewall | Restrict unnecessary traffic |
+| Services | Disable unnecessary services |
+| Updates | Apply security patches |
+| Logs | Enable security monitoring |
+| Applications | Use secure configurations |
+| Backups | Maintain recovery copies |
+
+## 10. Security Hardening and Vulnerability Management
+
+Security hardening focuses on improving system configurations and reducing exposure.
+
+Vulnerability management focuses on identifying, assessing, prioritizing, and addressing security vulnerabilities.
+
+Both practices work together to strengthen an organization's security posture.
+
+## Key Concepts Learned
+
+- Security Hardening.
+- Attack Surface Reduction.
+- Linux Hardening.
+- Windows Hardening.
+- Network Hardening.
+- Application Security.
+- Secure Configuration.
+- CIS Benchmarks.
+- NIST Guidelines.
+- Vulnerability Management.
+
+## Conclusion
+
+Security Hardening is an essential defensive cybersecurity practice. It helps reduce attack surfaces, strengthen system configurations, and minimize the risk of unauthorized access.
+
+Consistent hardening and regular security reviews help organizations maintain more secure IT environments.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 88
