@@ -1,1 +1,107 @@
+# Day 82 – Threat Hunting Fundamentals
 
+## Introduction
+
+Threat Hunting is a proactive cybersecurity process in which security professionals search for hidden threats, suspicious activities, and potential compromises that may not have been detected by automated security systems.
+
+Unlike traditional security monitoring, which mainly relies on alerts, threat hunting involves actively investigating systems, networks, and logs to identify unusual behavior.
+
+## 1. What is Threat Hunting?
+
+Threat Hunting is the process of searching for potential security threats before they cause significant damage.
+
+Its main objectives include:
+
+- Identifying hidden threats.
+- Detecting suspicious system activities.
+- Investigating unusual network behavior.
+- Finding Indicators of Compromise (IOCs).
+- Improving security detection capabilities.
+
+## 2. Threat Hunting vs Threat Monitoring
+
+| Threat Hunting | Threat Monitoring |
+|---|---|
+| Proactive investigation | Continuous monitoring |
+| Searches for hidden threats | Detects known suspicious patterns |
+| Analyst-driven | Often alert-driven |
+| Uses hypotheses and evidence | Uses predefined detection rules |
+
+## 3. Threat Hunting Process
+
+1. **Create a Hypothesis:** Develop an idea about possible suspicious activity.
+2. **Collect Data:** Gather logs and security information.
+3. **Investigate:** Examine unusual activities and patterns.
+4. **Identify Threats:** Determine whether suspicious behavior indicates a threat.
+5. **Respond:** Follow appropriate security procedures.
+6. **Document:** Record findings and improve detection methods.
+
+## 4. Types of Threat Hunting
+
+- **Hypothesis-Based Hunting:** Investigating a specific security assumption.
+- **IOC-Based Hunting:** Searching for known malicious indicators.
+- **Behavior-Based Hunting:** Identifying unusual activities and patterns.
+
+## 5. Important Threat Hunting Data Sources
+
+- Windows Event Logs.
+- Linux System Logs.
+- Firewall Logs.
+- DNS Logs.
+- Network Traffic Records.
+- Endpoint Security Logs.
+- Authentication Logs.
+- SIEM Alerts.
+
+## 6. Common Threat Hunting Tools
+
+- Splunk
+- Wazuh
+- Elastic Security
+- Microsoft Sentinel
+- Wireshark
+- Sysmon
+- Velociraptor
+
+## 7. Indicators of Compromise (IOCs)
+
+IOCs are pieces of evidence that may indicate a system has been compromised.
+
+Examples include:
+
+- Suspicious IP addresses.
+- Malicious domain names.
+- Unusual file hashes.
+- Unexpected processes.
+- Suspicious login activities.
+- Unauthorized configuration changes.
+
+## 8. Threat Hunting Best Practices
+
+- Establish normal system behavior.
+- Monitor important security events.
+- Investigate unusual activities.
+- Use reliable threat intelligence.
+- Maintain accurate investigation records.
+- Improve detection rules regularly.
+
+## Key Concepts Learned
+
+- Threat Hunting Fundamentals.
+- Proactive Threat Detection.
+- Threat Hunting Methodologies.
+- Indicators of Compromise.
+- Log Analysis.
+- Security Investigation.
+- Threat Intelligence.
+- Defensive Security Monitoring.
+
+## Conclusion
+
+Threat Hunting helps organizations identify threats that may remain unnoticed by traditional security monitoring systems. It strengthens defensive security by encouraging continuous investigation, analysis, and improvement of detection capabilities.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 82
