@@ -1,0 +1,258 @@
+
+
+# Day 72 – Python Cybersecurity Mini Project
+
+## Introduction
+
+Today, I focused on combining the Python concepts learned throughout Week 10 into a small defensive cybersecurity project.
+
+The goal was to develop a **Python Security Monitoring Toolkit** that combines basic log analysis and file integrity checking.
+
+This project demonstrates how Python can automate security-related tasks and generate useful reports.
+
+## Objectives
+
+- Apply Python programming fundamentals.
+- Process security log files.
+- Identify failed login events.
+- Calculate file hashes.
+- Compare file integrity.
+- Generate a security report.
+- Organize code into reusable functions.
+
+## 1. Project Overview
+
+The Python Security Monitoring Toolkit contains two basic modules:
+
+**Module 1 — Log Analyzer**
+
+- Reads a sample log file.
+- Counts failed login events.
+- Counts successful login events.
+- Displays a summary.
+
+**Module 2 — File Integrity Checker**
+
+- Calculates a SHA-256 hash.
+- Saves a baseline.
+- Compares current file contents against the baseline.
+- Reports whether a change was detected.
+
+## 2. Project Structure
+
+```text
+Python-Security-Toolkit/
+│
+├── main.py
+├── sample.log
+├── sample.txt
+├── baseline.json
+├── security_report.txt
+└── README.md
+```
+
+## 3. Sample Log File
+
+Create `sample.log`:
+
+```text
+INFO User admin logged in successfully
+WARNING Failed password for user guest
+WARNING Failed password for user admin
+INFO User analyst logged in successfully
+WARNING Failed password for user guest
+```
+
+These are fictional sample events.
+
+## 4. Main Python Program
+
+Create `main.py`:
+
+```python
+import hashlib
+import json
+import os
+
+BASELINE_FILE = "baseline.json"
+
+
+def analyze_logs(log_file):
+    failed = 0
+    successful = 0
+
+    try:
+        with open(log_file, "r") as file:
+            for line in file:
+                if "Failed password" in line:
+                    failed += 1
+
+                elif "logged in successfully" in line:
+                    successful += 1
+
+        return failed, successful
+
+    except FileNotFoundError:
+        print("Log file not found.")
+        return None
+
+
+def calculate_hash(file_path):
+    sha256 = hashlib.sha256()
+
+    with open(file_path, "rb") as file:
+        for chunk in iter(lambda: file.read(4096), b""):
+            sha256.update(chunk)
+
+    return sha256.hexdigest()
+
+
+def check_integrity(file_path):
+    if not os.path.isfile(file_path):
+        return "File not found."
+
+    current_hash = calculate_hash(file_path)
+
+    if not os.path.isfile(BASELINE_FILE):
+        return "No baseline available. Establish a trusted baseline first."
+
+    try:
+        with open(BASELINE_FILE, "r") as file:
+            baseline = json.load(file)
+
+    except (json.JSONDecodeError, OSError):
+        return "Unable to read the baseline."
+
+    saved_hash = baseline.get(file_path)
+
+    if saved_hash is None:
+        return "No baseline recorded for this file."
+
+    if current_hash == saved_hash:
+        return "File integrity verified."
+
+    return "WARNING: File contents have changed."
+
+
+def save_baseline(file_path):
+    if not os.path.isfile(file_path):
+        print("File not found.")
+        return
+
+    file_hash = calculate_hash(file_path)
+
+    baseline = {}
+
+    if os.path.isfile(BASELINE_FILE):
+        try:
+            with open(BASELINE_FILE, "r") as file:
+                baseline = json.load(file)
+
+        except (json.JSONDecodeError, OSError):
+            print("Existing baseline could not be read.")
+            return
+
+    baseline[file_path] = file_hash
+
+    with open(BASELINE_FILE, "w") as file:
+        json.dump(baseline, file, indent=4)
+
+    print("Baseline saved.")
+
+
+def main():
+    print("PYTHON SECURITY MONITORING TOOLKIT")
+    print("----------------------------------")
+
+    log_result = analyze_logs("sample.log")
+
+    if log_result is not None:
+        failed, successful = log_result
+
+        print("\nLOG ANALYSIS")
+        print("Failed logins:", failed)
+        print("Successful logins:", successful)
+
+    print("\nFILE INTEGRITY")
+    print(check_integrity("sample.txt"))
+
+
+if __name__ == "__main__":
+    main()
+```
+
+## 5. Running the Project
+
+Run the program from your terminal:
+
+```bash
+python main.py
+```
+
+Before the first integrity check, establish a trusted baseline using the `save_baseline()` function.
+
+For example, temporarily call this inside `main()`:
+
+```python
+save_baseline("sample.txt")
+```
+
+Run it once, then remove that line before checking for changes.
+
+## 6. Expected Learning Demonstration
+
+The program can demonstrate:
+
+- Counting authentication events.
+- Processing text-based log records.
+- Calculating SHA-256 hashes.
+- Comparing file contents.
+- Reporting missing or changed files.
+
+The exact output depends on the sample files and baseline state.
+
+## 7. Project Limitations
+
+This is an educational prototype, not a production security monitoring platform.
+
+It does not provide:
+
+- Real-time monitoring.
+- Automatic threat attribution.
+- Centralized log collection.
+- Tamper-proof baseline storage.
+- Complete detection of malicious activity.
+
+## 8. Future Improvements
+
+- Add support for multiple log formats.
+- Generate timestamped reports.
+- Support multiple monitored files.
+- Add a command-line interface.
+- Improve error handling.
+- Create a simple dashboard.
+- Add automated testing.
+
+## 9. Week 10 Learning Outcomes
+
+During this week, I explored:
+
+1. Python fundamentals for cybersecurity.
+2. File handling and automation.
+3. Log analysis using Python.
+4. Regular expressions for security.
+5. Network automation.
+6. Basic security scripting.
+7. Building a Python security tool.
+8. Developing a defensive security mini project.
+
+## Conclusion
+
+Week 10 helped me understand how Python programming can be applied to defensive cybersecurity.
+
+By combining file handling, log analysis, regular expressions, hashing, and automation, I explored the foundations of developing practical security tools.
+
+This mini project represents an important step in my journey toward becoming a defensive cybersecurity professional.
+
+**Day 72 completed — Python for Cybersecurity.**
+
