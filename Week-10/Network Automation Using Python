@@ -1,0 +1,126 @@
+
+
+# Day 69 – Network Automation Using Python
+
+## Introduction
+
+Network automation uses scripts and software to perform repetitive network-related tasks.
+
+Python can help security professionals collect network information, inspect connectivity, and automate basic administrative activities.
+
+Today, I explored Python's role in network information gathering and defensive network monitoring.
+
+## Objectives
+
+- Understand network automation.
+- Learn about Python networking libraries.
+- Collect basic network information.
+- Understand IP addresses and ports.
+- Explore safe network monitoring concepts.
+
+## 1. What Is Network Automation?
+
+Network automation uses scripts to perform tasks that would otherwise require repeated manual work.
+
+Examples include:
+
+- Collecting network interface information.
+- Checking connectivity.
+- Processing network records.
+- Monitoring service availability.
+- Generating network reports.
+
+## 2. Understanding Important Network Concepts
+
+| Concept | Explanation |
+|---|---|
+| IP Address | Identifies a device on a network. |
+| Port | Identifies a communication endpoint. |
+| Protocol | Defines communication rules. |
+| DNS | Translates domain names into IP addresses. |
+| TCP | Provides reliable, connection-oriented communication. |
+| UDP | Provides connectionless communication. |
+
+## 3. Collecting Local Host Information
+
+Python's `socket` module provides networking functionality.
+
+```python
+import socket
+
+hostname = socket.gethostname()
+
+try:
+    ip_address = socket.gethostbyname(hostname)
+
+    print("Hostname:", hostname)
+    print("Local IP:", ip_address)
+
+except socket.gaierror:
+    print("Unable to resolve hostname.")
+```
+
+## 4. Checking DNS Resolution
+
+```python
+import socket
+
+domain = "example.com"
+
+try:
+    ip_address = socket.gethostbyname(domain)
+    print("Domain:", domain)
+    print("Resolved IP:", ip_address)
+
+except socket.gaierror:
+    print("DNS resolution failed.")
+```
+
+This example performs a normal DNS lookup.
+
+## 5. Checking Connectivity
+
+A simple connectivity check can be performed using Python's standard library.
+
+```python
+import socket
+
+host = "example.com"
+port = 443
+
+try:
+    with socket.create_connection((host, port), timeout=5):
+        print("Connection successful.")
+
+except OSError:
+    print("Connection could not be established.")
+```
+
+Use this only with systems and services you are authorized to check.
+
+## 6. Applications in Defensive Security
+
+Python network automation can support:
+
+- Network inventory.
+- Connectivity monitoring.
+- DNS troubleshooting.
+- Service availability checks.
+- Network documentation.
+- Security administration.
+
+## Key Learning Outcomes
+
+- Understood basic network automation.
+- Explored Python's `socket` module.
+- Collected local hostname and IP information.
+- Practiced DNS resolution.
+- Learned basic connectivity checking.
+
+## Conclusion
+
+Python provides useful networking capabilities that help automate administrative and defensive security tasks. Understanding these tools creates a foundation for more advanced network monitoring and security automation.
+
+**Day 69 completed — Network Automation Using Python.**
+
+
