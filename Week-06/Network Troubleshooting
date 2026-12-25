@@ -1,0 +1,119 @@
+# Day 40 — Network Troubleshooting
+
+## 📌 What is Network Troubleshooting?
+
+Network troubleshooting is the process of identifying, diagnosing, and resolving problems that affect network connectivity and communication.
+
+It helps determine why a device cannot connect to a network, access a website, communicate with another device, or reach the internet.
+
+Network troubleshooting is an important skill for cybersecurity professionals and network administrators.
+
+## 🌐 Common Network Problems
+
+Some common network issues include:
+
+- **IP Configuration Issues:** Incorrect IP address, subnet mask, or default gateway.
+- **DNS Problems:** Domain names are not resolving into IP addresses.
+- **Connectivity Issues:** A device cannot communicate with another device or network.
+- **Routing Problems:** Network traffic is not reaching its intended destination.
+- **Packet Loss:** Some data packets fail to reach their destination.
+- **Firewall Restrictions:** Security rules block required network traffic.
+
+## 🔍 Network Troubleshooting Commands
+
+### 1. ping
+
+```bash
+ping example.com
+```
+
+Checks whether a destination is reachable and measures response time.
+
+### 2. ipconfig (Windows)
+
+```cmd
+ipconfig
+```
+
+Displays basic IP configuration.
+
+```cmd
+ipconfig /all
+```
+
+Displays detailed network information, including DNS servers and network adapter details.
+
+### 3. ip (Linux)
+
+```bash
+ip addr
+```
+
+Displays network interfaces and their IP addresses.
+
+```bash
+ip route
+```
+
+Displays the routing table.
+
+### 4. nslookup
+
+```bash
+nslookup example.com
+```
+
+Checks DNS resolution for a domain.
+
+### 5. tracert (Windows)
+
+```cmd
+tracert example.com
+```
+
+Shows the route packets take toward a destination.
+
+### 6. traceroute (Linux)
+
+```bash
+traceroute example.com
+```
+
+Helps identify the network path toward a destination.
+
+### 7. netstat
+
+```bash
+netstat -an
+```
+
+Displays network connections and listening ports.
+
+## 🛠️ Basic Troubleshooting Process
+
+A structured troubleshooting process can make network problems easier to identify.
+
+1. **Identify the Problem:** Understand what is not working.
+2. **Check Physical Connectivity:** Verify cables, Wi-Fi, and network connections.
+3. **Check IP Configuration:** Confirm the device has valid network settings.
+4. **Test Connectivity:** Use `ping` to test communication.
+5. **Check DNS:** Use `nslookup` to investigate domain resolution.
+6. **Trace the Network Route:** Use `tracert` or `traceroute`.
+7. **Review the Results:** Identify the possible cause and verify whether the issue is resolved.
+
+## 🔐 Network Troubleshooting and Cybersecurity
+
+Network troubleshooting also helps security analysts identify unusual network activity.
+
+Examples include:
+
+- Unexpected open ports.
+- Unusual outbound connections.
+- Suspicious DNS queries.
+- Unexpected changes in network configuration.
+- Repeated connection failures.
+- Possible firewall misconfigurations.
+
+These observations can help identify network misconfigurations and potential security incidents.
+
+## 🧠 What I
