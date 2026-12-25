@@ -1,0 +1,94 @@
+# Day 37 — DHCP (Dynamic Host Configuration Protocol)
+
+Today I learned about **DHCP (Dynamic Host Configuration Protocol)** and how devices automatically receive network configurations when they connect to a network.
+
+## 🌐 What is DHCP?
+
+DHCP is a network protocol that automatically assigns IP addresses and other network settings to devices.
+
+It makes network management easier because devices don't need to be configured manually every time they connect.
+
+## 🔍 What Information Does DHCP Provide?
+
+- IP Address
+- Subnet Mask
+- Default Gateway
+- DNS Server
+- Lease Duration
+
+## 🔄 How DHCP Works (DORA)
+
+I learned about the four main steps of DHCP:
+
+1. **Discover:** The device searches for a DHCP server.
+2. **Offer:** The server offers an available IP address.
+3. **Request:** The device requests the offered IP address.
+4. **Acknowledge:** The server confirms the IP address assignment.
+
+### DHCP Process
+
+```text
+Client → Discover → DHCP Server
+Client ← Offer ← DHCP Server
+Client → Request → DHCP Server
+Client ← Acknowledge ← DHCP Server
+```
+
+## 🔌 DHCP Port Numbers
+
+- UDP 67 — DHCP Server
+- UDP 68 — DHCP Client
+
+## 🛡️ DHCP and Cybersecurity
+
+DHCP is important for network communication, but improper configuration can create security risks.
+
+Some examples include:
+
+- Rogue DHCP servers
+- DHCP starvation attacks
+- Unauthorized network access
+- Incorrect network configurations
+
+Security professionals use network monitoring and appropriate protections to reduce these risks.
+
+## 💻 Practical Learning
+
+I explored my network configuration using:
+
+```bash
+ipconfig /all
+```
+
+This helped me understand how to identify:
+
+- My device's IP address
+- DHCP server
+- Default gateway
+- DNS servers
+- DHCP enabled status
+
+## 🧠 What I Learned
+
+- How DHCP automatically assigns IP addresses.
+- What the DORA process means.
+- The difference between DHCP client and server ports.
+- Why DHCP is important for network communication.
+- How DHCP configuration relates to network security.
+
+## 💡 My Takeaway
+
+Today I understood how devices receive network configurations automatically. It helped me connect my previous networking knowledge with how real networks operate.
+
+## 📚 Learning Resources
+
+- [Cloudflare — What is DHCP?](https://www.cloudflare.com/learning/network-layer/what-is-dhcp/)
+- [Cisco Networking Academy](https://skillsforall.com/)
+
+## 🎯 Next Step
+
+Learn more about DNS and how domain names are translated into IP addresses.
+
+**Day 37 completed ✅**
+
+#Cybersecurity #Networking #DHCP #Linux #LearningInPublic
