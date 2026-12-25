@@ -1,1 +1,169 @@
+# Day 85 – Wireshark Fundamentals
 
+## Introduction
+
+Wireshark is an open-source network protocol analyzer used to capture and inspect network packets.
+
+It helps cybersecurity professionals understand network communication, troubleshoot connectivity problems, and investigate suspicious network activities.
+
+## 1. What is Wireshark?
+
+Wireshark captures network traffic and displays packet information in a readable format.
+
+It supports the analysis of many protocols, including:
+
+- TCP.
+- UDP.
+- DNS.
+- HTTP.
+- TLS.
+- ICMP.
+- ARP.
+
+## 2. Main Wireshark Interface Components
+
+### Packet List Pane
+Displays captured packets with information such as source, destination, protocol, and length.
+
+### Packet Details Pane
+Shows detailed protocol information about a selected packet.
+
+### Packet Bytes Pane
+Displays packet data in hexadecimal and ASCII formats.
+
+### Display Filter Bar
+Allows analysts to filter captured packets based on specific conditions.
+
+## 3. Basic Wireshark Workflow
+
+1. Open Wireshark.
+2. Select an authorized network interface.
+3. Start packet capture.
+4. Generate or observe network traffic.
+5. Stop the capture.
+6. Apply display filters.
+7. Inspect packet details.
+8. Save the capture for further analysis.
+
+## 4. Common Wireshark Display Filters
+
+**Filter TCP traffic:**
+
+```text
+tcp
+```
+
+**Filter UDP traffic:**
+
+```text
+udp
+```
+
+**Filter DNS traffic:**
+
+```text
+dns
+```
+
+**Filter HTTP traffic:**
+
+```text
+http
+```
+
+**Filter ICMP traffic:**
+
+```text
+icmp
+```
+
+**Filter traffic from a specific IP:**
+
+```text
+ip.addr == 192.168.1.10
+```
+
+**Filter traffic using a specific port:**
+
+```text
+tcp.port == 443
+```
+
+**Filter packets with a specific destination:**
+
+```text
+ip.dst == 192.168.1.1
+```
+
+## 5. Important Wireshark Concepts
+
+### Packet Capture
+Recording network packets for inspection.
+
+### Protocol Analysis
+Examining how different network protocols communicate.
+
+### Packet Filtering
+Displaying only packets matching selected conditions.
+
+### Follow TCP Stream
+Viewing related TCP communication as a reconstructed stream.
+
+### Packet Timestamp
+Identifying when packets were captured.
+
+## 6. Wireshark in Cybersecurity
+
+Wireshark helps security professionals:
+
+- Investigate suspicious network connections.
+- Examine DNS requests.
+- Understand TCP handshakes.
+- Troubleshoot network issues.
+- Analyze communication patterns.
+- Investigate unexpected traffic.
+- Support incident response.
+
+## 7. Practical Analysis Example
+
+**Scenario:** A SOC analyst wants to investigate DNS communication on a workstation.
+
+Steps:
+
+1. Open an authorized packet capture.
+2. Apply the `dns` display filter.
+3. Review DNS queries and responses.
+4. Identify requested domain names.
+5. Examine response codes and destination information.
+6. Investigate unusual domains using trusted threat intelligence.
+7. Document the findings.
+
+## 8. Important Limitations
+
+- Encrypted traffic may hide application content.
+- Packet captures may contain sensitive information.
+- Capturing traffic requires appropriate permissions.
+- A suspicious packet does not automatically indicate an attack.
+
+## Key Concepts Learned
+
+- Wireshark Interface.
+- Packet Capture.
+- Packet Inspection.
+- Display Filters.
+- TCP and UDP Analysis.
+- DNS Analysis.
+- HTTP and TLS Traffic.
+- Network Troubleshooting.
+
+## Conclusion
+
+Wireshark is a valuable tool for network troubleshooting and cybersecurity investigations. It allows analysts to inspect packet-level communication and better understand network behavior.
+
+Learning Wireshark fundamentals develops practical skills needed for SOC operations and network security analysis.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 85
