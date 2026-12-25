@@ -1,0 +1,123 @@
+
+
+# Day 66 – Python File Handling & Automation
+
+## Introduction
+
+File handling is an important Python skill in cybersecurity because security tools regularly read, process, create, and organize files.
+
+Log files, configuration files, reports, and security records can all be processed using Python.
+
+Today, I explored file operations and basic automation.
+
+## Objectives
+
+- Understand file reading and writing.
+- Work with text files.
+- Understand file paths.
+- Handle file-related errors.
+- Automate repetitive file operations.
+- Learn how file handling supports security tasks.
+
+## 1. Reading a File
+
+Python can read information from an existing file.
+
+```python
+with open("security.log", "r") as file:
+    content = file.read()
+
+print(content)
+```
+
+The `with` statement automatically closes the file after use.
+
+## 2. Reading Files Line by Line
+
+Reading line by line is useful when processing large log files.
+
+```python
+with open("security.log", "r") as file:
+    for line in file:
+        print(line.strip())
+```
+
+## 3. Writing to a File
+
+Python can create reports and save information.
+
+```python
+report = "Security review completed."
+
+with open("report.txt", "w") as file:
+    file.write(report)
+```
+
+The `"w"` mode overwrites an existing file, so it should be used carefully.
+
+## 4. Appending Information
+
+The `"a"` mode adds information without replacing existing content.
+
+```python
+with open("report.txt", "a") as file:
+    file.write("\nNew security observation recorded.")
+```
+
+## 5. Handling Errors
+
+File operations can fail because a file is missing or access is restricted.
+
+```python
+try:
+    with open("security.log", "r") as file:
+        print(file.read())
+
+except FileNotFoundError:
+    print("The requested file was not found.")
+
+except PermissionError:
+    print("Permission denied.")
+```
+
+## 6. File Automation Example
+
+This example counts the number of lines in a text file.
+
+```python
+try:
+    with open("security.log", "r") as file:
+        lines = file.readlines()
+
+    print("Total lines:", len(lines))
+
+except FileNotFoundError:
+    print("Log file does not exist.")
+```
+
+## 7. Applications in Cybersecurity
+
+Python file handling can support:
+
+- Reading authentication logs.
+- Creating security reports.
+- Processing configuration files.
+- Organizing audit results.
+- Saving monitoring information.
+- Automating repetitive documentation tasks.
+
+## Key Learning Outcomes
+
+- Practiced reading and writing files.
+- Understood file access modes.
+- Learned basic exception handling.
+- Explored automated file processing.
+- Understood how Python supports security reporting.
+
+## Conclusion
+
+File handling allows Python programs to work with important system and security information. These skills provide a foundation for developing log analyzers, auditing tools, and automated reporting systems.
+
+**Day 66 completed — Python File Handling & Automation.**
+
+
