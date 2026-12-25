@@ -1,0 +1,133 @@
+
+
+# Day 74 – 
+
+## Introduction
+
+Today, I explored how security logs can be analyzed to identify suspicious activities and potential security incidents.
+
+Logs are important in cybersecurity because they record events happening across operating systems, applications, and networks. Security analysts use these records to investigate unusual behavior and understand what happened on a system.
+
+For this task, I focused on the concept of building a **Log Analyzer using Python**.
+
+## Objectives
+
+- Understand the importance of security logs.
+- Learn how to read and process log files.
+- Identify unusual login activity.
+- Detect repeated failed login attempts.
+- Understand how log analysis supports incident detection.
+- Explore ways to generate security reports.
+
+## 1. What Is Log Analysis?
+
+Log analysis is the process of reviewing system and application records to identify errors, unusual events, and possible security threats.
+
+Common examples include:
+
+- Failed login attempts.
+- Successful login events.
+- Changes to user accounts.
+- Unexpected system activities.
+- Service errors.
+- Unusual access patterns.
+
+## 2. Common Types of Security Logs
+
+| Log Type | Purpose |
+|---|---|
+| Authentication Logs | Record login attempts and authentication events. |
+| System Logs | Record operating system events. |
+| Application Logs | Record application activities and errors. |
+| Firewall Logs | Record network traffic decisions. |
+| Web Server Logs | Record website requests and responses. |
+
+On Linux systems, authentication and system events can commonly be found in locations such as `/var/log/auth.log` and `/var/log/syslog`, depending on the distribution.
+
+## 3. Understanding Failed Login Attempts
+
+Repeated failed login attempts can indicate suspicious activity.
+
+For example:
+
+- Multiple failed logins for the same account.
+- Login attempts from an unfamiliar source.
+- Unexpected login activity.
+- Repeated authentication failures.
+
+However, a failed login does not automatically mean an attack is happening. It should be investigated alongside other evidence.
+
+## 4. Python Log Analyzer Example
+
+The following example demonstrates how Python can read a sample log file and count failed login events.
+
+```python
+failed_attempts = 0
+
+with open("sample.log", "r") as file:
+    for line in file:
+        if "Failed password" in line:
+            failed_attempts += 1
+
+print("Log Analysis Report")
+print("-------------------")
+print("Failed login attempts:", failed_attempts)
+```
+
+This is a basic demonstration using sample log text. Real-world log formats may require more advanced parsing.
+
+## 5. Improving the Analyzer
+
+A more advanced version could include:
+
+- Counting failed login attempts.
+- Identifying frequently appearing usernames.
+- Grouping events by date.
+- Detecting repeated authentication failures.
+- Generating a summary report.
+- Handling missing or unreadable log files.
+
+## 6. Importance of Log Analysis in SOC
+
+Security Operations Center (SOC) analysts use log analysis to:
+
+- Monitor system activity.
+- Investigate suspicious events.
+- Support incident response.
+- Identify unusual authentication behavior.
+- Build timelines of security incidents.
+- Provide evidence for security investigations.
+
+Log analysis is also an important part of SIEM platforms such as Splunk and Microsoft Sentinel.
+
+## 7. Practical Learning
+
+During this learning activity, I focused on understanding how log files are structured and how Python can process them.
+
+My key learning points:
+
+1. Logs provide valuable information about system activity.
+2. Authentication logs help investigate login-related events.
+3. Python can automate basic log analysis.
+4. Repeated failed logins deserve further investigation.
+5. Log analysis is an essential defensive security skill.
+
+## 8. Future Improvements
+
+Possible improvements for this project include:
+
+- Support for multiple log formats.
+- Date and time filtering.
+- CSV report generation.
+- Detection rules for unusual patterns.
+- A simple command-line interface.
+- Integration with other defensive security tools.
+
+## Conclusion
+
+Today, I learned how log analysis helps security professionals understand system activity and investigate suspicious events.
+
+I also explored how Python can be used to automate basic log analysis. This project provides a foundation for developing more advanced defensive security and SOC-related tools.
+
+**Day 74 completed — continuing my cybersecurity learning journey.**
+
