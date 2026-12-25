@@ -1,0 +1,130 @@
+# Day 91 – SIEM Revision
+
+## Introduction
+
+SIEM stands for Security Information and Event Management. It is a cybersecurity solution that collects, analyzes, and monitors security-related data from different systems and devices.
+
+SIEM helps security teams identify suspicious activities, detect potential threats, investigate security incidents, and monitor an organization's IT infrastructure.
+
+## 1. What is SIEM?
+
+SIEM combines two important security functions:
+
+- **Security Information Management (SIM):** Collects, stores, and analyzes security logs.
+- **Security Event Management (SEM):** Monitors security events and generates alerts for suspicious activities.
+
+Together, these functions provide centralized security monitoring.
+
+## 2. How SIEM Works
+
+A typical SIEM workflow includes:
+
+1. **Data Collection:** Collects logs from servers, endpoints, firewalls, and applications.
+2. **Data Normalization:** Converts different log formats into a consistent structure.
+3. **Data Correlation:** Connects related security events.
+4. **Threat Detection:** Identifies suspicious patterns and potential threats.
+5. **Alert Generation:** Notifies security analysts about unusual activities.
+6. **Investigation:** Helps analysts examine events and determine their significance.
+7. **Reporting:** Generates reports for security monitoring and compliance.
+
+## 3. Common SIEM Data Sources
+
+SIEM systems collect information from:
+
+- Windows Event Logs.
+- Linux System Logs.
+- Firewall Logs.
+- Antivirus Logs.
+- IDS/IPS Alerts.
+- Network Devices.
+- Web Servers.
+- Authentication Systems.
+- Cloud Infrastructure.
+
+## 4. Important SIEM Concepts
+
+### Log Collection
+Gathering security records from different systems and devices.
+
+### Log Correlation
+Connecting multiple events to identify suspicious patterns.
+
+### Security Alerts
+Notifications generated when monitored activity matches a detection rule or suspicious pattern.
+
+### Alert Triage
+Reviewing alerts to determine their priority and whether further investigation is necessary.
+
+### False Positive
+A legitimate activity incorrectly identified as suspicious.
+
+### False Negative
+A real security threat that the detection system fails to identify.
+
+### Use Cases
+Specific detection scenarios designed to identify suspicious activities.
+
+## 5. Popular SIEM Tools
+
+### Splunk Enterprise Security
+Used for security monitoring, log analysis, threat detection, and investigation.
+
+### Microsoft Sentinel
+A cloud-based SIEM and security analytics solution.
+
+### IBM QRadar
+Provides centralized security monitoring and event analysis.
+
+### Elastic Security
+Provides security analytics, endpoint monitoring, and threat detection capabilities.
+
+### Wazuh
+An open-source security platform that provides log analysis, threat detection, file integrity monitoring, and endpoint security monitoring.
+
+## 6. Common SIEM Detection Scenarios
+
+- Multiple failed login attempts.
+- Suspicious administrator activity.
+- Unexpected privilege escalation.
+- Unusual network connections.
+- Malware detection alerts.
+- Suspicious changes to system files.
+- Unexpected login locations.
+- Unusual data transfer activity.
+
+## 7. Basic Splunk Search Examples
+
+Splunk uses Search Processing Language (SPL) to search and analyze machine-generated data.
+
+**Search for failed login events:**
+
+```spl
+index=security "failed login"
+```
+
+**Search for firewall events:**
+
+```spl
+index=firewall
+```
+
+**Search for errors:**
+
+```spl
+index=* "error"
+```
+
+**Count events by source:**
+
+```spl
+index=security
+| stats count by source
+```
+
+*Note: These are illustrative searches. Actual index names and field names depend on the configured environment.*
+
+## 8. Role of a SOC Analyst in SIEM
+
+A SOC analyst uses SIEM tools to:
+
+
