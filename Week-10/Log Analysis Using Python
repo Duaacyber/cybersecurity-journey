@@ -1,1 +1,130 @@
 
+
+# Day 67 – Log Analysis Using Python
+
+## Introduction
+
+Logs record activities performed by users, applications, and operating systems.
+
+Security analysts use logs to investigate unusual activity, understand system behavior, and identify events that may require further investigation.
+
+Today, I explored how Python can automate basic security log analysis.
+
+## Objectives
+
+- Understand security logs.
+- Learn how to process log files using Python.
+- Identify failed login events.
+- Count security-related events.
+- Generate a basic analysis report.
+
+## 1. Understanding Security Logs
+
+Common security log events include:
+
+- Successful login attempts.
+- Failed login attempts.
+- Account changes.
+- Authentication failures.
+- Service errors.
+- System activity.
+
+## 2. Sample Log File
+
+Create a file named `sample.log`:
+
+```text
+INFO User admin logged in successfully
+WARNING Failed password for user guest
+WARNING Failed password for user admin
+INFO User analyst logged in successfully
+WARNING Failed password for user guest
+```
+
+These are fictional sample events for learning.
+
+## 3. Basic Log Analyzer
+
+```python
+failed_attempts = 0
+successful_logins = 0
+
+with open("sample.log", "r") as file:
+    for line in file:
+        if "Failed password" in line:
+            failed_attempts += 1
+
+        elif "logged in successfully" in line:
+            successful_logins += 1
+
+print("Security Log Analysis")
+print("---------------------")
+print("Failed logins:", failed_attempts)
+print("Successful logins:", successful_logins)
+```
+
+## 4. Identifying Frequent Failed Login Events
+
+```python
+failed_users = {}
+
+with open("sample.log", "r") as file:
+    for line in file:
+        if "Failed password for user" in line:
+            username = line.split("Failed password for user ")[1].strip()
+
+            failed_users[username] = failed_users.get(username, 0) + 1
+
+for username, count in failed_users.items():
+    print(username, ":", count)
+```
+
+This example uses a simplified sample log format.
+
+## 5. Generating a Report
+
+```python
+report = """
+Security Log Analysis Report
+
+Review:
+- Failed login events
+- Successful login events
+- Frequently appearing usernames
+
+Further investigation may be required.
+"""
+
+with open("security_report.txt", "w") as file:
+    file.write(report)
+
+print("Report generated successfully.")
+```
+
+## 6. Importance in SOC Operations
+
+Log analysis is an important part of Security Operations Center work.
+
+It helps analysts:
+
+- Monitor authentication activity.
+- Investigate suspicious events.
+- Identify unusual patterns.
+- Support incident response.
+- Maintain records of security investigations.
+
+## Key Learning Outcomes
+
+- Understood the purpose of security logs.
+- Practiced reading log files using Python.
+- Counted authentication events.
+- Identified frequently appearing usernames.
+- Generated a basic security report.
+
+## Conclusion
+
+Python makes log analysis more efficient by automating repetitive tasks. This exercise introduced the basic concepts behind automated security monitoring and SOC analysis.
+
+**Day 67 completed — Log Analysis Using Python.**
+
+
