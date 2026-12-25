@@ -1,0 +1,86 @@
+# Day 39 — NAT (Network Address Translation)
+
+## 📌 What is NAT?
+
+NAT stands for **Network Address Translation**. It is a networking technique that allows devices in a private network to communicate with external networks, such as the internet, using translated IP addresses.
+
+NAT is commonly performed by routers and firewalls.
+
+It helps conserve public IPv4 addresses and allows multiple devices to share a public IP address.
+
+## 🌐 How NAT Works
+
+When a device inside a private network sends data to the internet:
+
+1. The device sends a packet using its private IP address.
+2. The router receives the packet.
+3. NAT translates the private source IP address into a public IP address.
+4. The packet travels to its destination.
+5. When the response returns, the router uses its translation information to forward the response to the correct internal device.
+
+## 🗂️ Types of NAT
+
+### 1. Static NAT
+- Maps one private IP address to one public IP address.
+- The mapping remains fixed.
+- Often used when a device needs a consistent public address.
+
+### 2. Dynamic NAT
+- Maps private IP addresses to public IP addresses from an available pool.
+- The mapping is assigned dynamically.
+
+### 3. PAT (Port Address Translation)
+- Also called NAT Overload.
+- Allows multiple devices to share one public IP address.
+- Uses different port numbers to keep connections separate.
+- Commonly used in home and office networks.
+
+## 🔐 NAT and Cybersecurity
+
+NAT plays a role in network architecture, but it should not be considered a complete security solution.
+
+Important security points:
+
+- NAT can make internal private IP addresses less directly visible to external networks.
+- Firewalls provide additional traffic filtering and access control.
+- Incorrect NAT rules can expose internal services.
+- Unnecessary port forwarding can increase security risks.
+- Network administrators should review NAT and firewall configurations regularly.
+
+## 💻 Useful Networking Commands
+
+### Windows
+
+```cmd
+ipconfig
+```
+
+Displays network configuration, including the device's private IP address.
+
+```cmd
+ipconfig /all
+```
+
+Displays detailed network configuration.
+
+### Linux
+
+```bash
+ip addr
+```
+
+Displays network interfaces and assigned IP addresses.
+
+```bash
+ip route
+```
+
+Displays the system's routing table.
+
+## 🧠 What I Learned
+
+- NAT stands for Network Address Translation.
+- NAT translates IP addresses between private and public networks.
+- It helps conserve public IPv4 addresses.
+- Static NAT, Dynamic NAT, and PAT are common NAT types.
+- PAT allows multiple devices to share one public
