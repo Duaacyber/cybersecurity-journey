@@ -1,1 +1,101 @@
+# Day 89 – SOC Analyst Interview Preparation
+
+## Introduction
+A Security Operations Center (SOC) Analyst is responsible for monitoring, detecting, investigating, and responding to cybersecurity threats. SOC analysts help organizations protect their networks, systems, and sensitive information.
+
+Preparing for a SOC Analyst interview requires understanding security fundamentals, monitoring tools, incident response, networking, and practical investigation techniques.
+
+## Key Responsibilities of a SOC Analyst
+
+- Monitor security alerts and events.
+- Investigate suspicious activities.
+- Analyze system and network logs.
+- Identify potential security incidents.
+- Detect malware and unauthorized access.
+- Escalate serious security incidents.
+- Document investigation findings.
+- Support incident response activities.
+
+## SOC Analyst Levels
+
+### Tier 1 – Security Monitoring
+- Monitor SIEM alerts.
+- Perform initial alert analysis.
+- Identify suspicious activities.
+- Filter false positives.
+- Escalate confirmed or suspicious incidents.
+
+### Tier 2 – Incident Investigation
+- Perform deeper security investigations.
+- Analyze logs and network traffic.
+- Investigate malware and suspicious files.
+- Determine the scope and impact of incidents.
+
+### Tier 3 – Advanced Threat Analysis
+- Perform advanced threat hunting.
+- Investigate complex attacks.
+- Develop detection strategies.
+- Improve security monitoring capabilities.
+
+## Important Technical Concepts
+
+1. SIEM (Security Information and Event Management)
+2. IDS and IPS
+3. Firewall Monitoring
+4. Endpoint Detection and Response (EDR)
+5. Incident Response
+6. Log Analysis
+7. Indicators of Compromise (IOCs)
+8. Threat Intelligence
+9. MITRE ATT&CK Framework
+10. Network Traffic Analysis
+
+## Common SOC Tools
+
+- Splunk
+- Wazuh
+- Wireshark
+- Suricata
+- Snort
+- Microsoft Sentinel
+- Elastic Security
+
+## Common Interview Questions
+
+**Q1: What is a SOC?**
+
+A SOC is a centralized security team or facility responsible for monitoring, detecting, analyzing, and responding to cybersecurity threats.
+
+**Q2: What is SIEM?**
+
+SIEM collects and analyzes security logs from different sources to identify suspicious activities and generate alerts.
+
+**Q3: What is the difference between IDS and IPS?**
+
+IDS detects suspicious network activities and generates alerts, while IPS can actively block malicious traffic.
+
+**Q4: What is a false positive?**
+
+A false positive occurs when a security system incorrectly identifies legitimate activity as a threat.
+
+**Q5: What is an IOC?**
+
+An Indicator of Compromise is evidence that may suggest a system has been compromised, such as a suspicious IP address, file hash, or domain.
+
+**Q6: What would you do after receiving a suspicious security alert?**
+
+I would review the alert, examine relevant logs, identify the affected system, investigate related activity, assess the severity, and follow the organization's escalation procedures.
+
+## Skills Developed
+
+- Understanding SOC operations.
+- Learning security monitoring responsibilities.
+- Understanding different SOC analyst levels.
+- Improving technical interview preparation.
+- Learning about common security tools.
+- Understanding security investigation workflows.
+
+## Conclusion
+
+SOC Analyst interview preparation helps develop the technical knowledge and analytical thinking required for defensive cybersecurity roles. Understanding monitoring, investigation, threat detection, and incident response is essential for working in a SOC environment.
 
