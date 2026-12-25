@@ -1,0 +1,177 @@
+
+
+# Day 71 – Build a Python Security Tool
+
+## Introduction
+
+Building security tools is an effective way to apply programming knowledge to practical cybersecurity problems.
+
+Today, I explored how to develop a basic **File Integrity Checker using Python**.
+
+The purpose of this tool is to calculate SHA-256 hashes and compare files against previously recorded values to identify unexpected changes.
+
+## Objectives
+
+- Understand file integrity monitoring.
+- Learn how SHA-256 hashing works.
+- Use Python's `hashlib` module.
+- Calculate file hashes.
+- Compare current and previously saved hashes.
+- Understand how integrity monitoring supports defensive security.
+
+## 1. What Is File Integrity Monitoring?
+
+File Integrity Monitoring (FIM) is a security process used to identify changes to important files.
+
+It can help detect:
+
+- Unexpected file modifications.
+- Accidental changes.
+- Unauthorized changes.
+- Changes to important configuration files.
+
+A hash acts like a digital fingerprint of file contents.
+
+## 2. Understanding SHA-256
+
+SHA-256 is a cryptographic hash function that produces a 256-bit digest.
+
+Important properties:
+
+- The same input produces the same hash.
+- Small input changes produce a different digest with overwhelming probability.
+- It is designed to be computationally difficult to reverse.
+
+## 3. Project Structure
+
+```text
+File-Integrity-Checker/
+│
+├── integrity_checker.py
+├── baseline.json
+├── sample.txt
+└── README.md
+```
+
+## 4. Python Implementation
+
+Create a file named `integrity_checker.py`.
+
+```python
+import hashlib
+import json
+import os
+
+BASELINE_FILE = "baseline.json"
+
+def calculate_hash(file_path):
+    sha256 = hashlib.sha256()
+
+    with open(file_path, "rb") as file:
+        for chunk in iter(lambda: file.read(4096), b""):
+            sha256.update(chunk)
+
+    return sha256.hexdigest()
+
+
+def save_baseline(file_path):
+    if not os.path.isfile(file_path):
+        print("File not found.")
+        return
+
+    file_hash = calculate_hash(file_path)
+
+    baseline = {
+        file_path: file_hash
+    }
+
+    with open(BASELINE_FILE, "w") as file:
+        json.dump(baseline, file, indent=4)
+
+    print("Baseline saved successfully.")
+
+
+def check_integrity(file_path):
+    if not os.path.isfile(file_path):
+        print("File not found.")
+        return
+
+    if not os.path.isfile(BASELINE_FILE):
+        print("Baseline file not found.")
+        return
+
+    with open(BASELINE_FILE, "r") as file:
+        baseline = json.load(file)
+
+    current_hash = calculate_hash(file_path)
+    saved_hash = baseline.get(file_path)
+
+    if saved_hash is None:
+        print("No baseline exists for this file.")
+
+    elif current_hash == saved_hash:
+        print("File integrity verified.")
+
+    else:
+        print("WARNING: File contents have changed.")
+
+
+print("1. Save baseline")
+print("2. Check integrity")
+
+choice = input("Select an option: ")
+target = input("Enter file path: ")
+
+if choice == "1":
+    save_baseline(target)
+
+elif choice == "2":
+    check_integrity(target)
+
+else:
+    print("Invalid option.")
+```
+
+## 5. How the Tool Works
+
+1. The user selects an operation.
+2. The program checks whether the target file exists.
+3. Python calculates the file's SHA-256 hash.
+4. The baseline operation saves the hash.
+5. The integrity operation compares the current hash with the saved hash.
+6. The program reports whether the contents match.
+
+## 6. Important Security Considerations
+
+- Store baseline data in a protected location.
+- Protect the baseline from unauthorized modification.
+- Use trusted initial file versions.
+- Investigate unexpected changes before deciding they are malicious.
+- Handle missing or corrupted baseline files carefully.
+
+The basic example is intended for learning and does not replace a production-grade integrity monitoring system.
+
+## 7. Future Improvements
+
+- Support multiple files.
+- Add directory monitoring.
+- Generate detailed reports.
+- Add timestamps.
+- Handle corrupted baseline data.
+- Add command-line arguments.
+
+## Key Learning Outcomes
+
+- Developed a basic defensive security tool.
+- Used SHA-256 hashing.
+- Practiced file integrity verification.
+- Applied Python functions and file handling.
+- Understood the role of baselines in monitoring.
+
+## Conclusion
+
+Today, I explored how Python can be used to build a practical file integrity checker. This project connected programming fundamentals with a real defensive security concept.
+
+**Day 71 completed — Build a Python Security Tool.**
+
+
