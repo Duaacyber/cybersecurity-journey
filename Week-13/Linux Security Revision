@@ -1,1 +1,272 @@
+# Day 93 – Linux Security Revision
 
+## Introduction
+
+Linux security is an important part of defensive cybersecurity because Linux systems are widely used in servers, cloud infrastructure, network devices, and security environments.
+
+Securing a Linux system involves managing users, controlling permissions, configuring services, monitoring logs, applying updates, and reducing unnecessary security risks.
+
+## 1. Linux User Management
+
+Linux supports multiple users, each with specific permissions and access rights.
+
+Important commands:
+
+```bash
+whoami
+who
+id
+users
+```
+
+### User Management Commands
+
+```bash
+sudo adduser username
+sudo passwd username
+sudo userdel username
+```
+
+These commands help administrators create, manage, and remove user accounts.
+
+## 2. Linux Groups
+
+Groups allow administrators to manage permissions for multiple users.
+
+Useful commands:
+
+```bash
+groups
+getent group
+sudo groupadd security
+sudo usermod -aG security username
+```
+
+## 3. Linux File Permissions
+
+Linux permissions determine who can read, write, or execute files.
+
+There are three main permission categories:
+
+- **Owner:** The user who owns the file.
+- **Group:** Users belonging to the assigned group.
+- **Others:** All other users.
+
+Permission types:
+
+- Read (r) = 4
+- Write (w) = 2
+- Execute (x) = 1
+
+Example:
+
+```bash
+ls -l
+chmod 755 filename
+chmod 644 filename
+chown user:group filename
+```
+
+## 4. Sudo and Privilege Management
+
+The sudo command allows authorized users to execute commands with elevated privileges.
+
+Useful commands:
+
+```bash
+sudo -l
+sudo visudo
+```
+
+Security best practices:
+
+- Follow the principle of least privilege.
+- Avoid unnecessary administrator access.
+- Review sudo permissions.
+- Use separate administrative accounts where appropriate.
+
+## 5. SSH Security
+
+SSH (Secure Shell) provides encrypted remote access to Linux systems.
+
+The main configuration file is:
+
+```text
+/etc/ssh/sshd_config
+```
+
+Important security considerations:
+
+- Use strong authentication.
+- Restrict unnecessary remote access.
+- Avoid direct root login where possible.
+- Use key-based authentication where appropriate.
+- Monitor authentication logs.
+- Keep SSH software updated.
+
+## 6. Linux Firewall
+
+A firewall controls incoming and outgoing network traffic.
+
+Common Linux firewall tools:
+
+- UFW
+- iptables
+- nftables
+
+Useful UFW commands:
+
+```bash
+sudo ufw status
+sudo ufw status verbose
+```
+
+Firewall configurations should follow the organization's network security policies.
+
+## 7. Linux Process and Service Monitoring
+
+Linux services run in the background and provide different system functions.
+
+Useful commands:
+
+```bash
+ps aux
+top
+systemctl list-units --type=service
+systemctl status ssh
+```
+
+Security monitoring includes identifying unexpected processes and reviewing unnecessary services.
+
+## 8. Linux System Logs
+
+Logs provide information about system activity, authentication events, errors, and services.
+
+Important log locations:
+
+```text
+/var/log/auth.log
+/var/log/syslog
+/var/log/kern.log
+```
+
+Useful commands:
+
+```bash
+sudo journalctl
+sudo journalctl -p err
+sudo tail -f /var/log/auth.log
+```
+
+Log locations vary between Linux distributions.
+
+## 9. System Updates and Patch Management
+
+Regular updates help fix vulnerabilities and improve system stability.
+
+For Debian-based systems:
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+Patch management is important for reducing exposure to known security vulnerabilities.
+
+## 10. Open Ports and Network Monitoring
+
+Open ports indicate services that may be accepting network connections.
+
+Useful commands:
+
+```bash
+ss -tuln
+ip addr
+ip route
+```
+
+Security professionals review exposed services and investigate unexpected network activity.
+
+## 11. File Integrity Monitoring
+
+File Integrity Monitoring (FIM) helps detect unauthorized changes to important files.
+
+It can monitor:
+
+- System configuration files.
+- Critical application files.
+- Important directories.
+- Sensitive system resources.
+
+Tools such as AIDE and Wazuh can support file integrity monitoring.
+
+## 12. Cron Jobs and Scheduled Tasks
+
+Cron allows Linux systems to execute scheduled tasks automatically.
+
+Useful commands:
+
+```bash
+crontab -l
+sudo ls -la /etc/cron.d/
+```
+
+Security reviews should identify unexpected scheduled tasks and verify that existing jobs are authorized.
+
+## 13. Linux Security Best Practices
+
+- Keep the operating system updated.
+- Use strong authentication.
+- Apply least-privilege access.
+- Review file permissions.
+- Disable unnecessary services.
+- Configure firewall policies.
+- Monitor authentication logs.
+- Secure remote access.
+- Review scheduled tasks.
+- Monitor critical file changes.
+- Maintain regular backups.
+
+## 14. Practical Linux Security Audit
+
+A basic security review can include:
+
+| Security Area | What to Check |
+|---|---|
+| Users | Unnecessary or inactive accounts |
+| Groups | Unexpected group memberships |
+| Permissions | Overly permissive files |
+| SSH | Remote access configuration |
+| Firewall | Firewall status and policies |
+| Services | Unnecessary running services |
+| Open Ports | Unexpected listening services |
+| Logs | Suspicious authentication events |
+| Updates | Available security updates |
+| Cron Jobs | Unexpected scheduled tasks |
+
+## Key Concepts Learned
+
+- Linux user and group management.
+- File permissions.
+- Sudo privileges.
+- SSH security.
+- Firewall configuration.
+- Process and service monitoring.
+- Linux system logs.
+- Patch management.
+- Network monitoring.
+- File integrity monitoring.
+- Cron jobs.
+- Linux security auditing.
+
+## Conclusion
+
+Linux security requires continuous monitoring, proper access control, secure configurations, and regular system maintenance.
+
+Understanding these security practices helps cybersecurity professionals identify weaknesses, reduce system risks, and maintain secure Linux environments.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 13  
+**Day:** 93
