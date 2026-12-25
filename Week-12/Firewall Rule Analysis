@@ -1,1 +1,147 @@
+# Day 87 – Firewall Rule Analysis
 
+## Introduction
+
+Firewall Rule Analysis is the process of reviewing firewall configurations to ensure network traffic is controlled according to security policies.
+
+Firewalls help protect systems by allowing or blocking network connections based on predefined rules.
+
+Analyzing these rules helps identify unnecessary access, configuration mistakes, and potential security weaknesses.
+
+## 1. What is a Firewall?
+
+A firewall is a network security system that monitors and controls incoming and outgoing traffic.
+
+It can be implemented through hardware, software, or cloud-based security services.
+
+## 2. What is a Firewall Rule?
+
+A firewall rule defines whether specific network traffic should be allowed, denied, or handled according to a configured policy.
+
+Common rule components include:
+
+- Source IP Address.
+- Destination IP Address.
+- Source Port.
+- Destination Port.
+- Network Protocol.
+- Traffic Direction.
+- Action.
+
+## 3. Common Firewall Actions
+
+- **Allow:** Permits matching traffic.
+- **Deny:** Blocks matching traffic.
+- **Reject:** Blocks traffic and may return an error response.
+- **Log:** Records matching traffic for monitoring.
+
+## 4. Types of Firewall Rules
+
+### Inbound Rules
+Control traffic entering a device or network.
+
+### Outbound Rules
+Control traffic leaving a device or network.
+
+### Allow Rules
+Permit approved connections.
+
+### Deny Rules
+Prevent unauthorized or unwanted connections.
+
+## 5. Firewall Rule Analysis Process
+
+1. Review existing firewall policies.
+2. Identify allowed and blocked traffic.
+3. Examine source and destination addresses.
+4. Review exposed services and ports.
+5. Identify duplicate or outdated rules.
+6. Check for overly broad permissions.
+7. Verify business requirements.
+8. Document recommended improvements.
+
+## 6. Common Firewall Misconfigurations
+
+- Unnecessarily exposed services.
+- Overly broad access permissions.
+- Unused firewall rules.
+- Duplicate rules.
+- Missing logging configurations.
+- Incorrect source or destination addresses.
+- Inconsistent security policies.
+
+## 7. Firewall Technologies
+
+- Windows Defender Firewall.
+- UFW.
+- iptables.
+- nftables.
+- Cisco Firewalls.
+- Palo Alto Networks Firewalls.
+- Cloud Security Groups.
+
+## 8. Basic Firewall Monitoring Commands
+
+**Linux UFW:**
+
+```bash
+sudo ufw status
+sudo ufw status verbose
+```
+
+**Windows PowerShell:**
+
+```powershell
+Get-NetFirewallProfile
+Get-NetFirewallRule
+```
+
+These commands help review firewall status and configured rules.
+
+## 9. Firewall Rule Review Example
+
+**Scenario:** A security analyst reviews a firewall configuration and discovers a rule that allows access from a broader range of addresses than required.
+
+The analyst should:
+
+1. Identify the rule.
+2. Determine its purpose.
+3. Verify the authorized source systems.
+4. Review related access requirements.
+5. Recommend restricting access to approved sources.
+6. Obtain appropriate authorization before making changes.
+7. Document the change.
+
+## 10. Firewall Security Best Practices
+
+- Apply least-privilege access.
+- Allow only necessary services.
+- Review rules regularly.
+- Remove obsolete rules.
+- Monitor firewall logs.
+- Document configuration changes.
+- Restrict administrative access.
+- Follow organizational security policies.
+
+## Key Concepts Learned
+
+- Firewall Fundamentals.
+- Firewall Rules.
+- Inbound and Outbound Traffic.
+- Allow and Deny Actions.
+- Network Access Control.
+- Firewall Misconfigurations.
+- Rule Review.
+- Firewall Monitoring.
+
+## Conclusion
+
+Firewall Rule Analysis helps organizations maintain secure network access and reduce unnecessary exposure.
+
+Regularly reviewing firewall configurations is an important defensive security practice that helps protect systems from unauthorized network communication.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 87
