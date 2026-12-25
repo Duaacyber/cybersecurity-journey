@@ -1,1 +1,126 @@
 
+
+# Day 65 – Python Refresher for Cybersecurity
+
+## Introduction
+
+Python is widely used in cybersecurity for automation, log analysis, system monitoring, data processing, and developing security tools.
+
+Today, I reviewed important Python fundamentals and explored how they can be applied to defensive cybersecurity tasks.
+
+## Objectives
+
+- Review Python syntax and variables.
+- Understand data types and operators.
+- Practice conditions and loops.
+- Work with functions.
+- Understand lists, dictionaries, and sets.
+- Explore Python's role in cybersecurity automation.
+
+## 1. Variables and Data Types
+
+Python supports different data types for storing information.
+
+```python
+username = "admin"
+login_attempts = 5
+is_authorized = False
+risk_score = 7.5
+
+print(username)
+print(login_attempts)
+print(is_authorized)
+print(risk_score)
+```
+
+Common data types:
+
+| Data Type | Example |
+|---|---|
+| String | `"Security"` |
+| Integer | `10` |
+| Float | `7.5` |
+| Boolean | `True` |
+| List | `[1, 2, 3]` |
+| Dictionary | `{"user": "admin"}` |
+
+## 2. Conditional Statements
+
+Conditions help programs make decisions based on specific situations.
+
+```python
+failed_attempts = 6
+
+if failed_attempts > 5:
+    print("Review this account for unusual activity.")
+else:
+    print("No alert based on this threshold.")
+```
+
+In cybersecurity, conditions can be used to flag unusual events for further investigation.
+
+## 3. Loops
+
+Loops allow us to process multiple records automatically.
+
+```python
+users = ["admin", "analyst", "guest"]
+
+for user in users:
+    print("Reviewing account:", user)
+```
+
+## 4. Functions
+
+Functions organize reusable code.
+
+```python
+def check_attempts(attempts):
+    if attempts > 5:
+        return "Review required"
+    return "No alert"
+
+print(check_attempts(8))
+```
+
+## 5. Dictionaries
+
+Dictionaries store information in key-value pairs.
+
+```python
+security_event = {
+    "username": "admin",
+    "event": "failed_login",
+    "severity": "medium"
+}
+
+print(security_event["username"])
+print(security_event["event"])
+```
+
+## 6. Why Python Matters in Cybersecurity
+
+Python can help with:
+
+- Security log analysis.
+- File integrity monitoring.
+- Data processing.
+- Network information collection.
+- Report generation.
+- Repetitive security tasks.
+
+## Key Learning Outcomes
+
+- Reviewed essential Python concepts.
+- Practiced conditional statements and loops.
+- Understood reusable functions.
+- Learned how dictionaries can represent security events.
+- Connected Python fundamentals with defensive security applications.
+
+## Conclusion
+
+Python fundamentals provide the foundation for building cybersecurity automation tools. Understanding these concepts makes it easier to develop scripts that process data, monitor events, and support security investigations.
+
+**Day 65 completed — Python for Cybersecurity.**
+
+
