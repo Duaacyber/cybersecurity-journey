@@ -1,1 +1,127 @@
+# Day 84 – Network Traffic Analysis
 
+## Introduction
+
+Network Traffic Analysis is the process of examining data traveling across a network to understand communication patterns, identify suspicious activities, and detect potential security threats.
+
+It is an important defensive cybersecurity skill used by SOC analysts and network security professionals.
+
+## 1. What is Network Traffic?
+
+Network traffic refers to the data transmitted between devices over a network.
+
+Examples include:
+
+- Web browsing requests.
+- File transfers.
+- Email communication.
+- DNS queries.
+- Application communication.
+- Remote connections.
+
+## 2. Types of Network Traffic
+
+- **TCP Traffic:** Reliable, connection-oriented communication.
+- **UDP Traffic:** Connectionless communication.
+- **HTTP/HTTPS Traffic:** Web communication.
+- **DNS Traffic:** Domain name resolution.
+- **ICMP Traffic:** Network diagnostics and error reporting.
+
+## 3. Important Network Traffic Components
+
+- Source IP Address.
+- Destination IP Address.
+- Source Port.
+- Destination Port.
+- Protocol.
+- Packet Size.
+- Timestamp.
+- Connection Status.
+
+These details help security analysts understand how devices communicate.
+
+## 4. Network Traffic Analysis Process
+
+1. Collect network traffic data.
+2. Identify communicating devices.
+3. Examine protocols and ports.
+4. Analyze traffic patterns.
+5. Identify unusual communication.
+6. Investigate suspicious connections.
+7. Document findings.
+
+## 5. Suspicious Network Activities
+
+Examples include:
+
+- Unexpected outbound connections.
+- Unusual data transfer volumes.
+- Repeated connection attempts.
+- Communication with suspicious domains.
+- Unexpected DNS requests.
+- Unusual network protocols.
+- Connections to unauthorized services.
+
+These activities require investigation because they may also have legitimate explanations.
+
+## 6. Common Network Analysis Tools
+
+- Wireshark.
+- tcpdump.
+- Zeek.
+- Suricata.
+- Snort.
+- NetworkMiner.
+
+## 7. Network Traffic Analysis in SOC
+
+SOC analysts examine network traffic to:
+
+- Investigate security alerts.
+- Identify suspicious connections.
+- Monitor communication patterns.
+- Detect possible data exfiltration.
+- Investigate malware-related traffic.
+- Support incident response.
+
+## 8. Basic Network Monitoring Commands
+
+**Linux:**
+
+```bash
+ip addr
+ip route
+ss -tuln
+netstat -an
+```
+
+**Packet capture with tcpdump:**
+
+```bash
+sudo tcpdump -i any
+```
+
+This command displays network packets visible on the selected interfaces. Use packet capture only on networks you own or are authorized to monitor.
+
+## Key Concepts Learned
+
+- Network Traffic Analysis.
+- TCP and UDP.
+- IP Addresses and Ports.
+- Network Protocols.
+- Packet Inspection.
+- Suspicious Connections.
+- Network Monitoring.
+- SOC Network Investigation.
+
+## Conclusion
+
+Network Traffic Analysis helps security professionals understand communication between devices and identify potentially suspicious network activities.
+
+It is an essential skill for threat detection, network monitoring, and defensive cybersecurity operations.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 84
