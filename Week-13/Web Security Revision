@@ -1,1 +1,215 @@
+# Day 94 – Web Security Revision
 
+## Introduction
+
+Web security focuses on protecting websites, web applications, servers, and user data from cyber threats.
+
+Web applications often handle sensitive information, user authentication, and database operations. Security weaknesses can expose these applications to unauthorized access, data theft, and other attacks.
+
+Understanding web security is essential for defensive cybersecurity and SOC operations.
+
+## 1. HTTP and HTTPS
+
+### HTTP (Hypertext Transfer Protocol)
+HTTP is used for communication between web browsers and web servers.
+
+### HTTPS (Hypertext Transfer Protocol Secure)
+HTTPS uses TLS encryption to protect communication between clients and servers.
+
+**Key Difference:**
+
+- HTTP does not provide transport encryption.
+- HTTPS protects data in transit using TLS.
+
+## 2. HTTP Methods
+
+Common HTTP methods include:
+
+| Method | Purpose |
+|---|---|
+| GET | Retrieve data |
+| POST | Submit data |
+| PUT | Replace a resource |
+| PATCH | Partially update a resource |
+| DELETE | Delete a resource |
+| HEAD | Retrieve response headers |
+
+## 3. HTTP Status Codes
+
+HTTP status codes indicate the result of a request.
+
+| Code | Meaning |
+|---|---|
+| 200 | OK |
+| 201 | Created |
+| 301 | Moved Permanently |
+| 302 | Found |
+| 400 | Bad Request |
+| 401 | Unauthorized |
+| 403 | Forbidden |
+| 404 | Not Found |
+| 500 | Internal Server Error |
+| 503 | Service Unavailable |
+
+## 4. HTTP Headers
+
+HTTP headers provide additional information about requests and responses.
+
+Important security headers:
+
+- **Content-Security-Policy (CSP):** Helps control which resources a browser can load.
+- **Strict-Transport-Security (HSTS):** Tells browsers to use HTTPS for future connections.
+- **X-Content-Type-Options:** Helps prevent MIME-type sniffing.
+- **Referrer-Policy:** Controls how much referrer information is shared.
+- **Permissions-Policy:** Controls access to certain browser features.
+
+## 5. Cookies and Sessions
+
+### Cookies
+Cookies are small pieces of information stored by a browser.
+
+They can support authentication, session management, and user preferences.
+
+### Sessions
+Sessions allow applications to maintain user state across multiple requests.
+
+Important cookie security attributes:
+
+- **Secure:** Sends the cookie only over secure connections.
+- **HttpOnly:** Prevents JavaScript from accessing the cookie.
+- **SameSite:** Helps control cross-site cookie transmission.
+
+## 6. Cross-Site Scripting (XSS)
+
+XSS is a web application vulnerability that allows attackers to inject malicious scripts into pages viewed by other users.
+
+### Types of XSS
+
+1. **Stored XSS:** Malicious input is stored by the application and later displayed to users.
+2. **Reflected XSS:** Malicious input is included in an immediate server response.
+3. **DOM-Based XSS:** Client-side JavaScript processes untrusted data in an unsafe way.
+
+### Prevention
+
+- Apply context-aware output encoding.
+- Validate and sanitize untrusted input appropriately.
+- Implement Content Security Policy.
+- Avoid unsafe DOM manipulation.
+
+## 7. SQL Injection (SQLi)
+
+SQL Injection occurs when an application handles untrusted input in a way that allows unintended SQL commands to be executed.
+
+### Potential Impact
+
+- Unauthorized database access.
+- Exposure of sensitive information.
+- Unauthorized data modification.
+- Authentication bypass.
+
+### Prevention
+
+- Use parameterized queries.
+- Apply secure database access controls.
+- Validate input.
+- Avoid constructing SQL queries through unsafe string concatenation.
+- Handle database errors securely.
+
+## 8. Authentication and Authorization
+
+### Authentication
+Verifies the identity of a user.
+
+Example: Logging in with a username and password.
+
+### Authorization
+Determines what an authenticated user is allowed to access.
+
+Example: A normal user cannot access administrator-only features.
+
+### Security Best Practices
+
+- Use multi-factor authentication.
+- Apply strong password policies.
+- Implement secure password storage.
+- Enforce role-based access control.
+- Manage sessions securely.
+
+## 9. OWASP Top 10
+
+The OWASP Top 10:2025 highlights major web application security risk categories.
+
+1. Broken Access Control.
+2. Security Misconfiguration.
+3. Software Supply Chain Failures.
+4. Cryptographic Failures.
+5. Injection.
+6. Insecure Design.
+7. Authentication Failures.
+8. Software or Data Integrity Failures.
+9. Security Logging and Alerting Failures.
+10. Mishandling of Exceptional Conditions.
+
+The OWASP Top 10 helps developers and security professionals understand common application security risks.
+
+## 10. Common Web Security Tools
+
+- **Burp Suite:** Web application security testing.
+- **OWASP ZAP:** Web application security scanning.
+- **Nmap:** Network discovery and service identification.
+- **Nikto:** Web server security scanning.
+- **Browser Developer Tools:** Inspect requests, responses, and browser behavior.
+
+## 11. Web Security Testing and Monitoring
+
+Defensive web security reviews may include:
+
+- Reviewing HTTP response headers.
+- Checking HTTPS configuration.
+- Identifying outdated software.
+- Reviewing authentication mechanisms.
+- Examining access control.
+- Monitoring suspicious web requests.
+- Reviewing application error logs.
+- Checking session management.
+- Identifying exposed sensitive information.
+
+Testing should only be performed on systems you own or have explicit permission to assess.
+
+## 12. Web Security Best Practices
+
+- Enforce HTTPS.
+- Use secure cookie attributes.
+- Implement strong authentication.
+- Apply least-privilege access.
+- Use parameterized SQL queries.
+- Encode untrusted output.
+- Configure security headers.
+- Keep web frameworks updated.
+- Monitor application logs.
+- Perform regular security assessments.
+
+## Key Concepts Learned
+
+- HTTP and HTTPS.
+- HTTP methods and status codes.
+- HTTP security headers.
+- Cookies and sessions.
+- Cross-Site Scripting.
+- SQL Injection.
+- Authentication and authorization.
+- OWASP Top 10.
+- Web application security tools.
+- Secure web application practices.
+
+## Conclusion
+
+Web security is essential for protecting applications, user accounts, and sensitive information.
+
+Understanding common vulnerabilities, secure configurations, authentication, session management, and security monitoring helps cybersecurity professionals identify weaknesses and support secure web environments.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 13  
+**Day:** 94
