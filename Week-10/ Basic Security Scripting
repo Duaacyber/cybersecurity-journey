@@ -1,0 +1,127 @@
+
+
+# Day 70 – Basic Security Scripting
+
+## Introduction
+
+Security scripting involves writing small programs that automate repetitive security-related tasks.
+
+Python is especially useful because it provides libraries for file processing, system information, hashing, and log analysis.
+
+Today, I explored basic defensive security scripts and how automation can improve system monitoring.
+
+## Objectives
+
+- Understand security scripting.
+- Learn how to automate basic tasks.
+- Generate file hashes.
+- Check file existence.
+- Handle errors.
+- Understand the importance of automation in defensive security.
+
+## 1. Checking File Existence
+
+Python's `os` module can help determine whether a file exists.
+
+```python
+import os
+
+file_path = "security.log"
+
+if os.path.exists(file_path):
+    print("File exists.")
+else:
+    print("File not found.")
+```
+
+## 2. Generating a File Hash
+
+Hashing can help verify whether a file has changed.
+
+Python's `hashlib` module supports cryptographic hash functions.
+
+```python
+import hashlib
+
+file_path = "sample.txt"
+
+sha256 = hashlib.sha256()
+
+with open(file_path, "rb") as file:
+    for chunk in iter(lambda: file.read(4096), b""):
+        sha256.update(chunk)
+
+print("SHA-256:", sha256.hexdigest())
+```
+
+## 3. Understanding File Integrity
+
+File integrity monitoring helps detect unexpected modifications.
+
+A file's hash can be calculated at one point in time and compared with a previously recorded trusted hash.
+
+If the hashes differ, the file's contents have changed. The difference does not automatically mean malicious activity.
+
+## 4. Checking File Information
+
+```python
+import os
+
+file_path = "sample.txt"
+
+if os.path.exists(file_path):
+    print("File size:", os.path.getsize(file_path), "bytes")
+    print("Is file:", os.path.isfile(file_path))
+else:
+    print("File does not exist.")
+```
+
+## 5. Automating a Basic Security Report
+
+```python
+from datetime import datetime
+
+report = f"""
+Security Script Report
+Generated: {datetime.now()}
+
+Checks performed:
+- File existence
+- File information
+- Basic integrity review
+
+Status: Review completed
+"""
+
+with open("security_report.txt", "w") as file:
+    file.write(report)
+
+print("Security report saved.")
+```
+
+## 6. Applications of Security Scripting
+
+Security scripts can help with:
+
+- File integrity checks.
+- Log processing.
+- System information collection.
+- Security report generation.
+- Configuration reviews.
+- Repetitive administrative tasks.
+
+## Key Learning Outcomes
+
+- Understood basic security scripting.
+- Practiced file checks.
+- Generated SHA-256 hashes.
+- Explored file integrity monitoring.
+- Created a basic security report.
+
+## Conclusion
+
+Security scripting helps automate repetitive tasks and improves the efficiency of defensive security work. Python provides a strong foundation for building tools that monitor files, process information, and support system auditing.
+
+**Day 70 completed — Basic Security Scripting.**
+
+
