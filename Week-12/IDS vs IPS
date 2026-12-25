@@ -1,1 +1,133 @@
+# Day 86 – IDS vs IPS
 
+## Introduction
+
+Intrusion Detection Systems (IDS) and Intrusion Prevention Systems (IPS) are network security technologies used to identify and help protect against suspicious or malicious activities.
+
+Both technologies monitor network traffic and support organizational security, but they have different responsibilities.
+
+## 1. What is IDS?
+
+IDS stands for Intrusion Detection System.
+
+It monitors network or system activities to identify suspicious behavior and generate security alerts.
+
+Its main purpose is detection and notification.
+
+### Main Functions
+
+- Monitor network traffic.
+- Detect suspicious activities.
+- Identify known attack patterns.
+- Generate security alerts.
+- Support security investigations.
+
+## 2. What is IPS?
+
+IPS stands for Intrusion Prevention System.
+
+It monitors network traffic and can automatically take action to block or prevent detected malicious activity.
+
+### Main Functions
+
+- Monitor network traffic.
+- Detect suspicious behavior.
+- Block matching malicious traffic.
+- Apply configured security policies.
+- Generate security alerts.
+
+## 3. IDS vs IPS
+
+| Feature | IDS | IPS |
+|---|---|---|
+| Full Form | Intrusion Detection System | Intrusion Prevention System |
+| Primary Purpose | Detect threats | Detect and prevent threats |
+| Response | Generates alerts | Can block suspicious traffic |
+| Deployment | Often passive monitoring | Often inline |
+| Traffic Blocking | Generally no | Yes |
+| Main Role | Detection | Prevention |
+
+## 4. Types of IDS
+
+### Network-Based IDS (NIDS)
+Monitors network traffic to identify suspicious activities.
+
+### Host-Based IDS (HIDS)
+Monitors activities on individual systems, such as file changes and system events.
+
+## 5. Types of IPS
+
+### Network-Based IPS (NIPS)
+Monitors network traffic and can block suspicious connections.
+
+### Host-Based IPS (HIPS)
+Monitors activity on an individual endpoint and can prevent certain malicious actions.
+
+## 6. Detection Methods
+
+### Signature-Based Detection
+Identifies known threats using predefined patterns.
+
+### Anomaly-Based Detection
+Identifies activities that deviate from established normal behavior.
+
+### Policy-Based Detection
+Identifies activity that violates configured security policies.
+
+## 7. Common IDS/IPS Tools
+
+- Snort.
+- Suricata.
+- Zeek (network security monitoring).
+- Security Onion.
+- Wazuh (host-based security monitoring and detection).
+
+## 8. Role in SOC Operations
+
+SOC analysts use IDS and IPS alerts to:
+
+- Investigate suspicious traffic.
+- Identify possible intrusion attempts.
+- Review security events.
+- Analyze source and destination information.
+- Identify false positives.
+- Escalate potential security incidents.
+- Improve detection rules.
+
+## 9. Example Scenario
+
+**Scenario:** An IDS detects suspicious network activity.
+
+The security analyst:
+
+1. Reviews the alert.
+2. Identifies the affected network.
+3. Examines related traffic.
+4. Checks whether the activity is legitimate.
+5. Determines the severity.
+6. Escalates the incident when necessary.
+
+If an IPS is deployed, configured prevention rules may automatically block matching traffic.
+
+## Key Concepts Learned
+
+- Intrusion Detection System.
+- Intrusion Prevention System.
+- NIDS and HIDS.
+- NIPS and HIPS.
+- Signature-Based Detection.
+- Anomaly-Based Detection.
+- Network Security Monitoring.
+- SOC Alert Investigation.
+
+## Conclusion
+
+IDS and IPS are important security technologies that help organizations monitor and protect their networks.
+
+IDS focuses on identifying and reporting suspicious activity, while IPS can actively prevent detected threats. Both support a stronger defensive security strategy.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 86
