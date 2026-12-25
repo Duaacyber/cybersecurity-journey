@@ -1,0 +1,165 @@
+
+# Day 90 – Scenario-Based Security Questions
+
+## Introduction
+
+Scenario-based security questions help develop the analytical and problem-solving skills required in defensive cybersecurity.
+
+SOC analysts often encounter suspicious activities, unusual network traffic, unauthorized login attempts, malware alerts, and other security incidents. They must investigate these situations, identify potential threats, and follow appropriate security procedures.
+
+## 1. Multiple Failed Login Attempts
+
+**Scenario:** A user account has multiple failed login attempts within a short period.
+
+**Possible Causes:**
+- Incorrect password attempts.
+- Brute-force activity.
+- Password spraying.
+- Unauthorized access attempts.
+
+**Investigation:**
+- Review authentication logs.
+- Identify the source IP address.
+- Check the affected account.
+- Look for unusual login patterns.
+- Determine whether any login was successful.
+
+**Defensive Response:**
+- Follow account protection procedures.
+- Escalate suspicious activity.
+- Recommend additional authentication protections.
+
+## 2. Suspicious Network Traffic
+
+**Scenario:** A security monitoring system detects unusual outbound network traffic.
+
+**Possible Causes:**
+- Unauthorized communication.
+- Malware activity.
+- Data exfiltration.
+- Unusual application behavior.
+
+**Investigation:**
+- Examine network logs.
+- Identify the destination IP and domain.
+- Review traffic patterns.
+- Check the affected device.
+- Compare activity with normal network behavior.
+
+## 3. Malware Detection Alert
+
+**Scenario:** Antivirus software detects a suspicious file on an employee's computer.
+
+**Investigation:**
+- Review the detection alert.
+- Identify the affected device.
+- Examine the file hash.
+- Check available security intelligence.
+- Review related endpoint events.
+
+**Defensive Response:**
+- Follow organizational isolation procedures.
+- Escalate the incident.
+- Support malware removal and recovery.
+- Document investigation findings.
+
+## 4. Suspicious Email
+
+**Scenario:** An employee reports receiving an email containing an unexpected attachment and suspicious link.
+
+**Possible Threat:**
+- Phishing.
+- Malicious attachments.
+- Credential theft.
+- Social engineering.
+
+**Investigation:**
+- Examine the sender information.
+- Review email headers.
+- Check the URL reputation.
+- Identify other recipients.
+- Determine whether anyone interacted with the email.
+
+**Defensive Response:**
+- Report the email to the security team.
+- Follow procedures to remove similar messages.
+- Notify affected users when necessary.
+
+## 5. Unauthorized USB Device
+
+**Scenario:** An unknown USB device is detected on a company computer.
+
+**Investigation:**
+- Identify the device and affected endpoint.
+- Review device connection logs.
+- Check endpoint security alerts.
+- Determine whether files were accessed or transferred.
+
+**Defensive Response:**
+- Follow organizational removable-media policies.
+- Escalate suspicious activity.
+- Document the findings.
+
+## 6. Unusual Privileged Account Activity
+
+**Scenario:** An administrator account performs unexpected activities outside its normal pattern.
+
+**Investigation:**
+- Review privileged account logs.
+- Check login history.
+- Identify actions performed.
+- Examine changes to system configurations.
+- Verify whether the activity was authorized.
+
+**Defensive Response:**
+- Escalate suspicious privileged activity.
+- Follow access-control procedures.
+- Preserve relevant evidence.
+
+## 7. Unexpected Firewall Alert
+
+**Scenario:** A firewall generates an alert about unusual traffic.
+
+**Investigation:**
+- Review firewall logs.
+- Identify source and destination addresses.
+- Examine the protocol and port information.
+- Compare the activity against approved network policies.
+- Determine whether the traffic is legitimate.
+
+## Important Investigation Framework
+
+A SOC analyst can use the following general workflow:
+
+1. **Identify:** Recognize the suspicious activity.
+2. **Analyze:** Examine relevant security events and logs.
+3. **Validate:** Determine whether the alert represents a genuine threat.
+4. **Assess:** Understand the potential impact and severity.
+5. **Respond:** Follow approved incident response procedures.
+6. **Document:** Record findings and actions.
+7. **Escalate:** Involve the appropriate security team when required.
+
+## Key Concepts Learned
+
+- Brute-force attacks.
+- Password spraying.
+- Phishing and social engineering.
+- Malware detection.
+- Network traffic analysis.
+- Privileged account monitoring.
+- Endpoint security.
+- Firewall monitoring.
+- Incident investigation.
+- Security incident documentation.
+
+## Conclusion
+
+Scenario-based security analysis develops the practical thinking required in SOC operations. A SOC analyst must understand security alerts, investigate suspicious activities, assess potential risks, and follow structured response procedures.
+
+The ability to analyze evidence and make informed decisions is an essential skill in defensive cybersecurity.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 13  
+**Day:** 90
