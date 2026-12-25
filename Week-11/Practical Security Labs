@@ -1,0 +1,183 @@
+
+
+# Day 75 – Practical Security Labs
+
+## Introduction
+
+Practical labs are an important part of cybersecurity learning because they help turn theoretical knowledge into real-world skills.
+
+Today, I focused on defensive security labs involving Linux security, network monitoring, authentication, and log analysis.
+
+The main goal was to understand how security weaknesses can be identified, investigated, and documented in a controlled environment.
+
+## Objectives
+
+- Practice basic Linux security auditing.
+- Understand network monitoring.
+- Explore authentication security.
+- Review system logs.
+- Identify common security misconfigurations.
+- Document findings and possible solutions.
+
+## 1. Linux Security Auditing Lab
+
+Linux security auditing helps identify configurations that may expose a system to unnecessary risks.
+
+Areas to review:
+
+- User accounts and groups.
+- File and directory permissions.
+- SSH configuration.
+- Firewall status.
+- Running services.
+- Available system updates.
+
+Example commands:
+
+```bash
+whoami
+id
+groups
+sudo ufw status
+systemctl --type=service --state=running
+```
+
+**Learning outcome:** Understanding how Linux configuration and permissions affect system security.
+
+## 2. Network Monitoring Lab
+
+Network monitoring helps administrators understand communication between devices and identify unusual network activity.
+
+Areas to observe:
+
+- Active network connections.
+- Listening services.
+- Network interface information.
+- Unexpected communication patterns.
+
+Example commands:
+
+```bash
+ip addr
+ip route
+ss -tuln
+```
+
+**Learning outcome:** Understanding network visibility and how administrators review active connections and listening services.
+
+## 3. Authentication Security Lab
+
+Authentication security ensures that only authorized users can access systems and resources.
+
+Topics explored:
+
+- Strong password policies.
+- User account management.
+- Login monitoring.
+- Multi-factor authentication.
+- Account access permissions.
+
+Example commands:
+
+```bash
+who
+last
+```
+
+**Learning outcome:** Understanding how authentication controls help protect user accounts.
+
+## 4. Log Monitoring Lab
+
+System logs provide records of events that can help investigate security incidents.
+
+Areas to review:
+
+- Failed login events.
+- Successful authentication events.
+- System errors.
+- Service activity.
+- Unusual account activity.
+
+Example command:
+
+```bash
+sudo journalctl -n 50
+```
+
+**Learning outcome:** Learning how logs support security monitoring and incident investigation.
+
+## 5. File Permissions Lab
+
+Incorrect file permissions can expose sensitive information or allow unauthorized modifications.
+
+Important Linux permission concepts:
+
+| Permission | Meaning |
+|---|---|
+| Read (r) | View file contents. |
+| Write (w) | Modify file contents. |
+| Execute (x) | Execute a file or access a directory. |
+
+Example commands:
+
+```bash
+ls -l
+stat filename
+```
+
+**Learning outcome:** Understanding how Linux permissions help control access to files and directories.
+
+## 6. Firewall Security Lab
+
+A firewall helps control incoming and outgoing network traffic according to defined rules.
+
+Topics explored:
+
+- Firewall status.
+- Allowed traffic.
+- Blocked traffic.
+- Default policies.
+- Rule review.
+
+Example commands:
+
+```bash
+sudo ufw status verbose
+sudo ufw show added
+```
+
+**Learning outcome:** Understanding how firewall policies contribute to network protection.
+
+## 7. Lab Documentation
+
+Every practical security lab should include proper documentation.
+
+A useful report structure:
+
+| Section | Description |
+|---|---|
+| Lab Name | Name of the exercise. |
+| Objective | What the lab is designed to teach. |
+| Environment | Operating system and tools used. |
+| Procedure | High-level steps performed. |
+| Observations | What was discovered. |
+| Findings | Security issues or configurations identified. |
+| Recommendations | Suggested defensive improvements. |
+
+## 8. Key Lessons
+
+- Practical exercises improve technical understanding.
+- Linux auditing helps identify configuration weaknesses.
+- Network monitoring provides visibility into system communication.
+- Authentication controls protect user accounts.
+- Logs support investigation and incident response.
+- Documentation makes security findings easier to communicate.
+
+## Conclusion
+
+Today, I explored several practical defensive security areas, including Linux auditing, network monitoring, authentication, file permissions, firewall management, and log analysis.
+
+These exercises helped connect cybersecurity concepts with practical system administration and security monitoring skills.
+
+**Day 75 completed — continuing my cybersecurity learning journey.**
+
