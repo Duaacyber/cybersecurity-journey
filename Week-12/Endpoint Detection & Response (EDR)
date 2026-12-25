@@ -1,1 +1,124 @@
+# Day 83 – Endpoint Detection & Response (EDR)
 
+## Introduction
+
+Endpoint Detection and Response (EDR) is a cybersecurity technology used to monitor, detect, investigate, and respond to suspicious activities on endpoint devices.
+
+Endpoints include computers, laptops, servers, and other devices connected to an organization's network.
+
+EDR helps security teams identify potential threats and investigate suspicious endpoint behavior.
+
+## 1. What is an Endpoint?
+
+An endpoint is a device that connects to a network.
+
+Examples:
+
+- Desktop computers.
+- Laptops.
+- Servers.
+- Workstations.
+- Virtual machines.
+
+Endpoints can become targets of malware, unauthorized access, and other cyber threats.
+
+## 2. How EDR Works
+
+EDR continuously collects endpoint activity and analyzes it for suspicious behavior.
+
+Its workflow includes:
+
+1. Data Collection.
+2. Activity Monitoring.
+3. Threat Detection.
+4. Alert Generation.
+5. Investigation.
+6. Incident Response.
+7. Reporting.
+
+## 3. Main Features of EDR
+
+- Real-time endpoint monitoring.
+- Suspicious process detection.
+- Malware detection.
+- File activity monitoring.
+- Behavioral analysis.
+- Threat investigation.
+- Endpoint isolation capabilities.
+- Incident reporting.
+
+## 4. EDR vs Traditional Antivirus
+
+| Antivirus | EDR |
+|---|---|
+| Focuses on malware prevention and detection | Provides broader endpoint monitoring and response |
+| Often uses signatures and other detection methods | Uses behavioral and contextual analysis |
+| Primarily protects individual devices | Supports centralized endpoint visibility |
+| Limited investigation capabilities | Provides detailed investigation capabilities |
+
+## 5. EDR vs XDR
+
+**EDR:** Focuses primarily on endpoint security.
+
+**XDR (Extended Detection and Response):** Combines security information from multiple sources, such as endpoints, networks, email, and cloud environments.
+
+## 6. Common EDR Tools
+
+- Microsoft Defender for Endpoint.
+- CrowdStrike Falcon.
+- SentinelOne.
+- Sophos Intercept X.
+- Cortex XDR.
+- Wazuh (open-source security monitoring platform with endpoint detection capabilities).
+
+## 7. Role of a SOC Analyst in EDR
+
+A SOC analyst uses EDR solutions to:
+
+- Review endpoint alerts.
+- Investigate suspicious processes.
+- Analyze malware detections.
+- Identify unusual file activities.
+- Examine endpoint timelines.
+- Investigate affected devices.
+- Escalate security incidents.
+- Document investigation findings.
+
+## 8. EDR Investigation Example
+
+**Scenario:** An endpoint security tool generates an alert about suspicious activity on a workstation.
+
+Investigation steps:
+
+1. Review the generated alert.
+2. Identify the affected endpoint.
+3. Examine the process information.
+4. Review related file and network activities.
+5. Check available threat intelligence.
+6. Determine the severity.
+7. Follow approved containment and response procedures.
+8. Document the investigation.
+
+## Key Concepts Learned
+
+- Endpoint Security.
+- Endpoint Detection and Response.
+- Behavioral Analysis.
+- Malware Detection.
+- Process Monitoring.
+- Threat Investigation.
+- EDR vs Antivirus.
+- EDR vs XDR.
+- SOC Endpoint Monitoring.
+
+## Conclusion
+
+EDR is an important component of modern cybersecurity because it provides visibility into endpoint activities and helps security teams investigate potential threats.
+
+Understanding EDR technologies helps defensive security professionals improve endpoint protection and incident response capabilities.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 83
