@@ -1,1 +1,189 @@
+# Day 89 – Defensive Security Capstone
 
+## Introduction
+
+A Defensive Security Capstone brings together the knowledge and skills developed throughout a cybersecurity learning journey.
+
+It focuses on applying defensive security concepts to a practical security assessment involving system monitoring, network analysis, security configurations, and incident investigation.
+
+The purpose is to demonstrate an understanding of how different defensive security practices work together to protect an IT environment.
+
+## 1. Capstone Objectives
+
+- Apply defensive cybersecurity fundamentals.
+- Understand system security configurations.
+- Review network security.
+- Identify potential security weaknesses.
+- Analyze security logs.
+- Understand incident investigation.
+- Document security findings.
+- Recommend security improvements.
+
+## 2. Main Security Assessment Areas
+
+### A. Linux Security Assessment
+
+Review:
+
+- User accounts.
+- Groups and permissions.
+- SSH configurations.
+- Firewall status.
+- Open ports.
+- Running services.
+- System updates.
+- Authentication logs.
+- Scheduled tasks.
+
+### B. Network Security Assessment
+
+Review:
+
+- Network configuration.
+- IP addressing.
+- Listening services.
+- Network protocols.
+- Firewall rules.
+- Suspicious connections.
+- Network segmentation.
+
+### C. Web Security Assessment
+
+Review:
+
+- HTTP and HTTPS.
+- Security headers.
+- Cookie attributes.
+- Authentication mechanisms.
+- Access controls.
+- OWASP Top 10 risks.
+- Application logging.
+
+### D. Security Monitoring
+
+Review:
+
+- Windows Event Logs.
+- Linux System Logs.
+- Authentication events.
+- SIEM alerts.
+- Suspicious activities.
+- Indicators of Compromise.
+
+### E. Incident Response
+
+Understand how to:
+
+- Identify suspicious activity.
+- Analyze relevant evidence.
+- Assess incident severity.
+- Follow containment procedures.
+- Support recovery.
+- Document findings.
+
+## 3. Tools Used in Defensive Security
+
+| Tool | Purpose |
+|---|---|
+| Nmap | Network discovery and service identification |
+| Wireshark | Network packet analysis |
+| Wazuh | Security monitoring and detection |
+| Splunk | Log analysis and SIEM |
+| Burp Suite | Web application security testing |
+| Lynis | Linux security auditing |
+| UFW | Linux firewall management |
+| GitHub | Project documentation and version control |
+
+## 4. Practical Project: Linux Security Scanner
+
+One of my main projects is a Bash-based Linux Security Scanner.
+
+The tool performs automated security checks across important areas of a Linux system.
+
+### Main Audit Areas
+
+1. User Accounts.
+2. Password Policies.
+3. SSH Configuration.
+4. Firewall Status.
+5. Open Ports.
+6. SUID/SGID Files.
+7. File Permissions.
+8. Running Services.
+9. System Updates.
+10. System Logging.
+11. Cron Jobs.
+12. Kernel Security.
+
+### Project Goals
+
+- Identify potential configuration weaknesses.
+- Automate security auditing.
+- Generate structured security reports.
+- Improve Linux security awareness.
+- Support defensive system administration.
+
+## 5. Security Assessment Workflow
+
+1. Define the assessment scope.
+2. Collect system and network information.
+3. Review security configurations.
+4. Examine logs and monitoring data.
+5. Identify potential security weaknesses.
+6. Assess risks and priorities.
+7. Recommend defensive improvements.
+8. Document the final findings.
+
+All assessments should be conducted on systems owned by you or with explicit authorization.
+
+## 6. Security Findings Documentation
+
+A professional security report should include:
+
+- Assessment Overview.
+- Scope of Assessment.
+- Tools Used.
+- Security Checks Performed.
+- Observations.
+- Identified Weaknesses.
+- Risk Assessment.
+- Recommended Improvements.
+- Conclusion.
+
+## 7. Skills Demonstrated
+
+- Linux Security Auditing.
+- Network Monitoring.
+- Web Security Fundamentals.
+- SIEM Fundamentals.
+- Log Analysis.
+- Threat Detection.
+- Incident Response.
+- Security Configuration Review.
+- Technical Documentation.
+- Defensive Security Practices.
+
+## 8. Future Improvements
+
+Further development can include:
+
+- Integrating automated log analysis.
+- Improving security report generation.
+- Adding additional Linux security checks.
+- Developing Python-based security automation.
+- Integrating monitoring tools.
+- Improving project documentation.
+
+## Conclusion
+
+The Defensive Security Capstone combines theoretical knowledge and practical cybersecurity skills into a structured assessment.
+
+It demonstrates an understanding of system security, network monitoring, threat detection, incident investigation, and security hardening.
+
+This capstone represents an important milestone in developing the skills needed for defensive cybersecurity and future SOC analyst responsibilities.
+
+---
+
+**Learning Path:** Defensive Cybersecurity  
+**Week:** 12  
+**Day:** 89
